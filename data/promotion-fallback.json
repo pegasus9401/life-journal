@@ -12,18 +12,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120668632",
-    "name": "7 DAYS Кроасан Super Max/Double Super Max 110 г",
-    "store": "Kaufland",
-    "oldPrice": 1.02,
-    "price": 0.79,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/325_20668632-1",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:102900547",
     "name": "7 DAYS Bake Rolls различни видове 80 г",
     "store": "Kaufland",
@@ -81,18 +69,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20862228_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120680787",
-    "name": "Аквилон Яйца 10 бр.",
-    "store": "Kaufland",
-    "oldPrice": 2.17,
-    "price": 1.49,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00600330_V_341813",
     "source": "SmartPazar"
   },
   {
@@ -360,18 +336,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100110640",
-    "name": "Брей! Катък с печени чушки 400 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.14,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4049726011217_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120969482",
     "name": "БРЕЙ! Компот различни видове 680 г",
     "store": "Kaufland",
@@ -429,42 +393,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20859185_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100089022",
-    "name": "Брей! Салата Кьопоолу 400 г",
-    "store": "Kaufland",
-    "oldPrice": 2.76,
-    "price": 1.93,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/257_00089022",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100089018",
-    "name": "Брей! Салата Тиквички с млечен сос 400 г",
-    "store": "Kaufland",
-    "oldPrice": 1.53,
-    "price": 1.07,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/257_00089018_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100089021",
-    "name": "Брей! Салата чушки с чесън 400 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.14,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/257_00089021_P",
     "source": "SmartPazar"
   },
   {
@@ -672,66 +600,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120966938",
-    "name": "Вернада Чушки с чесън и магданоз",
-    "store": "Kaufland",
-    "oldPrice": 3.99,
-    "price": 2.79,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20966938_P.jpg",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120791833",
-    "name": "Веселина Боб по манастирски без консерванти 400 г",
-    "store": "Kaufland",
-    "oldPrice": 2.89,
-    "price": 2.02,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20791833_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120791836",
-    "name": "Веселина Европейска салата 250 г",
-    "store": "Kaufland",
-    "oldPrice": 2.09,
-    "price": 1.46,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20791836_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120791847",
-    "name": "Веселина Кьопоолу без консерванти 400 г",
-    "store": "Kaufland",
-    "oldPrice": 3.19,
-    "price": 2.23,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20791847_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120791845",
-    "name": "Веселина Руска салата без консерванти 400 г",
-    "store": "Kaufland",
-    "oldPrice": 3.05,
-    "price": 2.13,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20791845_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120985420",
     "name": "ВЕСЕЛИНА Салата Апетитка",
     "store": "Kaufland",
@@ -741,42 +609,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20985420_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120791844",
-    "name": "Веселина Снежанка без консерванти 400 г",
-    "store": "Kaufland",
-    "oldPrice": 3.35,
-    "price": 2.34,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20791844_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120791850",
-    "name": "Веселина Тиквички с млечен сос 250 г",
-    "store": "Kaufland",
-    "oldPrice": 2.15,
-    "price": 1.5,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20791850_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100093300",
-    "name": "Вита баница различни видове 460 г",
-    "store": "Kaufland",
-    "oldPrice": 2.59,
-    "price": 1.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/155_00093300C_P",
     "source": "SmartPazar"
   },
   {
@@ -873,66 +705,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2823430000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120990000",
-    "name": "Денито Бургер салата 250 г",
-    "store": "Kaufland",
-    "oldPrice": 3.29,
-    "price": 2.3,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20990000_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120919741",
-    "name": "ДЕНИТО Гирос салата 250 г",
-    "store": "Kaufland",
-    "oldPrice": 2.99,
-    "price": 2.09,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800040205024_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101201543",
-    "name": "Денито Салата Пикантна 250 г",
-    "store": "Kaufland",
-    "oldPrice": 3.05,
-    "price": 2.13,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/325_01201543B_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120704997",
-    "name": "Денито Салата различни видове 380 г",
-    "store": "Kaufland",
-    "oldPrice": 3.38,
-    "price": 2.36,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20704997__P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120919738",
-    "name": "ДЕНИТО Турска разядка с патладжан 250 г",
-    "store": "Kaufland",
-    "oldPrice": 1.99,
-    "price": 1.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800040204966_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -1332,18 +1104,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120878465",
-    "name": "Златен Клас Макаронени изделия различни видове 400 г",
-    "store": "Kaufland",
-    "oldPrice": 0.71,
-    "price": 0.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20878465_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120816787",
     "name": "Златен сезон Бисквити различни видове 170 г",
     "store": "Kaufland",
@@ -1512,78 +1272,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:101000080",
-    "name": "КЕН Кренвирши от свежата витрина",
-    "store": "Kaufland",
-    "oldPrice": 7.36,
-    "price": 4.99,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2822350000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100084049",
-    "name": "Кенар Разядка различни видове 200 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.14,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058538008_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100084050",
-    "name": "Кенар Разядка Тиро 200 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.14,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058538022_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101200261",
-    "name": "Кенар Руска салата с шунка 400 г",
-    "store": "Kaufland",
-    "oldPrice": 3.27,
-    "price": 2.28,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058521444_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120278366",
-    "name": "Кенар Салата зеле, моркови и майонеза 400 г",
-    "store": "Kaufland",
-    "oldPrice": 2.91,
-    "price": 2.03,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20278366_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101200183",
-    "name": "Кенар Салата Снежанка 400 г",
-    "store": "Kaufland",
-    "oldPrice": 4.34,
-    "price": 3.03,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058500180_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100033348",
     "name": "Кефал от свежата витрина",
     "store": "Kaufland",
@@ -1605,42 +1293,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20872649_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120280184",
-    "name": "Класик Европейска салата 700 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.14,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058544641_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120280185",
-    "name": "Класик Салата Катък с печени чушки 700 г",
-    "store": "Kaufland",
-    "oldPrice": 3.83,
-    "price": 2.68,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058544634_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101201642",
-    "name": "Класик Салата Снежанка 700 г",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 1.78,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058533645_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -2388,42 +2040,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100061675",
-    "name": "Народен Салам различни видове 320 г",
-    "store": "Kaufland",
-    "oldPrice": 2.59,
-    "price": 1.81,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800206520268_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100010195",
-    "name": "Народен Салам различни видове 750 г",
-    "store": "Kaufland",
-    "oldPrice": 5.19,
-    "price": 3.63,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800047732837_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100096924",
-    "name": "Народен Шпек различни видове 700 г",
-    "store": "Kaufland",
-    "oldPrice": 8.29,
-    "price": 5.8,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00096924_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100048663",
     "name": "Насладки Бисквити с пълнеж различни видове 134 г",
     "store": "Kaufland",
@@ -2628,18 +2244,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:101000438",
-    "name": "Пилешки крила от свежата витрина",
-    "store": "Kaufland",
-    "oldPrice": 3.57,
-    "price": 2.99,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2810840000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:121006816",
     "name": "Пилешки сет за паниране гурме 1,010 кг",
     "store": "Kaufland",
@@ -2685,18 +2289,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800008645268_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120343817",
-    "name": "ПОЛИННА Кашкавал от краве мляко 750 г",
-    "store": "Kaufland",
-    "oldPrice": null,
-    "price": 5.11,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20343817_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -2964,18 +2556,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120281433",
-    "name": "Руска салата 700 г",
-    "store": "Kaufland",
-    "oldPrice": 1.99,
-    "price": 1.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20281433_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:109700152",
     "name": "Салата Айсберг",
     "store": "Kaufland",
@@ -2985,30 +2565,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3802913050748_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101200912",
-    "name": "Салата Снежанка 1 кг",
-    "store": "Kaufland",
-    "oldPrice": 2.89,
-    "price": 2.02,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800799040129_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120281386",
-    "name": "Салата Снежанка 700 г",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 1.78,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800799044134_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -3300,18 +2856,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:109700563",
-    "name": "Сладки картофи",
-    "store": "Kaufland",
-    "oldPrice": 1.85,
-    "price": 1.25,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100042212",
     "name": "Сом филе от свежата витрина",
     "store": "Kaufland",
@@ -3525,18 +3069,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2860730000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120834451",
-    "name": "Сьомга филе С-трим",
-    "store": "Kaufland",
-    "oldPrice": 20.45,
-    "price": 15.25,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/SB-858-2810420000000-BG-1",
     "source": "SmartPazar"
   },
   {
@@ -3924,54 +3456,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120686771",
-    "name": "Хапни Веган салата различни видове 250 г",
-    "store": "Kaufland",
-    "oldPrice": 3.16,
-    "price": 2.21,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/257_20686771_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101200311",
-    "name": "Хапни Руска салата 400 г",
-    "store": "Kaufland",
-    "oldPrice": 1.27,
-    "price": 0.88,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/01200311_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101200911",
-    "name": "ХАПНИ Руска салата с шунка 1 кг",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 1.78,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/257_01200911_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100047291",
-    "name": "Хапни Салата Снежанка 400 г",
-    "store": "Kaufland",
-    "oldPrice": 1.53,
-    "price": 1.07,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800799043847_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120343046",
     "name": "Хек почистен",
     "store": "Kaufland",
@@ -4353,18 +3837,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00036555_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:109700141",
-    "name": "Ягоди 250 г",
-    "store": "Kaufland",
-    "oldPrice": 3.99,
-    "price": 2.99,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4049726004806_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -5172,18 +4644,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120816508",
-    "name": "Bonuss Тоалетна хартия трипластова 32 + 8 бр.",
-    "store": "Kaufland",
-    "oldPrice": null,
-    "price": 5.11,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800090603894_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:106500206",
     "name": "Bormioli Rocco Комплект за уиски Selecta",
     "store": "Kaufland",
@@ -5652,54 +5112,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100057631",
-    "name": "Classic Max Руска салата 1 кг",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.14,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058537452_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100064320",
-    "name": "Classic Max Салата Боб с лютеница 400 г",
-    "store": "Kaufland",
-    "oldPrice": 1.27,
-    "price": 0.88,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058537643_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100051273",
-    "name": "Classic Max Салата Дзадзики 250 г",
-    "store": "Kaufland",
-    "oldPrice": 1.42,
-    "price": 0.99,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00051273_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100057630",
-    "name": "Classic Max Салата Снежанка 1 кг",
-    "store": "Kaufland",
-    "oldPrice": 3.37,
-    "price": 2.35,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800058537469_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120727212",
     "name": "Cleanic Tампони за грим Pure Effect 120 + 30 бр.",
     "store": "Kaufland",
@@ -6084,18 +5496,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120772888",
-    "name": "CROWN LED LCD телевизор 40FB22FH 40\" (101 см)",
-    "store": "Kaufland",
-    "oldPrice": 194.24,
-    "price": 134.9,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20772888_CROWN_40FB22FH",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120383974",
     "name": "Dallmayr Кафе капсули различни видове 56 г",
     "store": "Kaufland",
@@ -6201,54 +5601,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20866691_P.jpg",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100093209",
-    "name": "Dante Суха храна за кучета 10 кг",
-    "store": "Kaufland",
-    "oldPrice": 10.22,
-    "price": 8.17,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00093209_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100080166",
-    "name": "Dante Храна за котки различни видове 415 г",
-    "store": "Kaufland",
-    "oldPrice": 0.74,
-    "price": 0.59,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/8595606410893_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100080161",
-    "name": "Dante Храна за кучета различни видове 1240 г",
-    "store": "Kaufland",
-    "oldPrice": 2.02,
-    "price": 1.61,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/8595606411029_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100093218",
-    "name": "Dante Храна за кучета с вкус на говеждо 2 кг",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 2.04,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00093218_P",
     "source": "SmartPazar"
   },
   {
@@ -7344,66 +6696,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120659380",
-    "name": "FUZE TEA Диня без захар 1,5 л",
-    "store": "Kaufland",
-    "oldPrice": 3.56,
-    "price": 2.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20659380_P.jpg",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100082674",
-    "name": "Fuze Tea Студен чай горски плодове 1,5 л",
-    "store": "Kaufland",
-    "oldPrice": 3.56,
-    "price": 2.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5449000236067_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100082673",
-    "name": "Fuze Tea Студен чай манго и ананас 1,5 л РЕТ",
-    "store": "Kaufland",
-    "oldPrice": 3.56,
-    "price": 2.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5449000216335_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120329556",
-    "name": "Fuze Tea Студен чай различни видове 1,5 л",
-    "store": "Kaufland",
-    "oldPrice": 3.56,
-    "price": 2.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/664_00082702_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100082702",
-    "name": "Fuze Tea Студен чай различни видове 1,5 л PET",
-    "store": "Kaufland",
-    "oldPrice": 3.56,
-    "price": 2.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5449000236630_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100900436",
     "name": "Galaxy Сладолед във фунийка различни видове 74,5 г",
     "store": "Kaufland",
@@ -8304,18 +7596,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100096920",
-    "name": "K-Classic Деликатесна салата 400 г",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 1.78,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4008900122903_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:103001222",
     "name": "K-Classic Домати различни видове 400 г",
     "store": "Kaufland",
@@ -8409,30 +7689,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/DE20603159_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120922121",
-    "name": "K-CLASSIC Салата с патладжан 380 г",
-    "store": "Kaufland",
-    "oldPrice": 2.35,
-    "price": 1.64,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20922121B_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120922120",
-    "name": "K-CLASSIC Салата с цедeнo мляко и червено цвекло 380 г",
-    "store": "Kaufland",
-    "oldPrice": 2.39,
-    "price": 1.67,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20922120B_P",
     "source": "SmartPazar"
   },
   {
@@ -9456,18 +8712,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120871462",
-    "name": "LUENGO Боб със зеленчуци 570 г",
-    "store": "Kaufland",
-    "oldPrice": null,
-    "price": 1.32,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20871462_20",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120899687",
     "name": "LUMINARC Сервиз за хранене Feston 19 части",
     "store": "Kaufland",
@@ -9597,18 +8841,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20271024_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120759100",
-    "name": "MEGGLE Разядка с чушки различни видове 400 г",
-    "store": "Kaufland",
-    "oldPrice": 4.09,
-    "price": 2.86,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20759100_P",
     "source": "SmartPazar"
   },
   {
@@ -10440,18 +9672,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120918748",
-    "name": "Nova Brasilia Кафе на зърна 900 г",
-    "store": "Kaufland",
-    "oldPrice": 19.99,
-    "price": 11.59,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/492_20918748",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:102400355",
     "name": "Nova Brasilia Мляно кафе различни видове 200 г",
     "store": "Kaufland",
@@ -10677,18 +9897,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3838824086576_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120705655",
-    "name": "Paltsidis Дзадзики млечна салата",
-    "store": "Kaufland",
-    "oldPrice": 1.99,
-    "price": 1.39,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5202073000115_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -11181,30 +10389,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4607037120013_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:102803551",
-    "name": "Pringles Чипс различни вкусове 160 - 165 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 1.95,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5053990101573_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:102803550",
-    "name": "Pringles Чипс сметана и лук 165 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 1.95,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5053990101597_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -12453,78 +11637,6 @@
     "validUntil": "29.11",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20706673_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100089040",
-    "name": "Somersby Сайдер 0,33 л",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800069004448_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120701990",
-    "name": "Somersby Сайдер 4,5% vol 0,33 л",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/Somersby_Bottle_330mL_Raspberry_Lime",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100047984",
-    "name": "Somersby Сайдер боровинка 0,33 л",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800069005995_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100108049",
-    "name": "Somersby Сайдер Горски плодове",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00108049_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100010468",
-    "name": "Somersby Сайдер круша",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00010468_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:102303361",
-    "name": "Somersby Сайдер различни вкусове 0,33 л бутилка",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.75,
-    "validFrom": "25.11",
-    "validUntil": "28.11",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/02303361_P",
     "source": "SmartPazar"
   },
   {
@@ -13860,18 +12972,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11330915",
-    "name": "- Мини понички 3 x 22 g",
-    "store": "Lidl",
-    "oldPrice": null,
-    "price": 0.79,
-    "validFrom": "23.11",
-    "validUntil": "29.11",
-    "url": "https://www.lidl.bg/p/mini-ponicki/p11330915",
-    "imageUrl": "https://www.lidl.bg/assets/gcp3cf925378877493d9caa2557e24665fa.png",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11273376",
     "name": "- Плетен козунак 500 g",
     "store": "Lidl",
@@ -14028,15 +13128,15 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11332611",
-    "name": "Бели тигрови скариди 400 g",
+    "id": "Lidl:11030746",
+    "name": "Био веган блок за мазане 200 g",
     "store": "Lidl",
-    "oldPrice": null,
-    "price": 7.99,
-    "validFrom": "30.11",
+    "oldPrice": 1.78,
+    "price": 1.39,
+    "validFrom": "09.11",
     "validUntil": "06.12",
-    "url": "https://www.lidl.bg/p/beli-tigrovi-skaridi/p11332611",
-    "imageUrl": "https://www.lidl.bg/assets/gcpe26a8343f0204c5685aa1fd622807346.png",
+    "url": "https://www.lidl.bg/p/bio-vegan-blok-za-mazane/p11030746",
+    "imageUrl": "https://www.lidl.bg/assets/gcp0465793acc1d44ffb40135ddf5407a94.png",
     "source": "SmartPazar"
   },
   {
@@ -14344,8 +13444,8 @@
     "name": "Домати за kg",
     "store": "Lidl",
     "oldPrice": 3.15,
-    "price": 2.19,
-    "validFrom": "23.11",
+    "price": 1.99,
+    "validFrom": "27.11",
     "validUntil": "29.11",
     "url": "https://www.lidl.bg/p/domati/p11029800",
     "imageUrl": "https://www.lidl.bg/assets/gcpefa14120b1e747cb9d19ee94955bb690.jpg",
@@ -14832,18 +13932,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11030061",
-    "name": "Круши за kg",
-    "store": "Lidl",
-    "oldPrice": 2.99,
-    "price": 1.79,
-    "validFrom": "26.11",
-    "validUntil": "29.11",
-    "url": "https://www.lidl.bg/p/krusi/p11030061",
-    "imageUrl": "https://www.lidl.bg/assets/gcpac32fc462787456ab7ebd5b7c1fac34c.jpg",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11588867",
     "name": "Кускус 400 g",
     "store": "Lidl",
@@ -14896,7 +13984,7 @@
     "name": "Лалета 7 бр.",
     "store": "Lidl",
     "oldPrice": null,
-    "price": 4.39,
+    "price": 3.99,
     "validFrom": "04.12",
     "validUntil": "06.12",
     "url": "https://www.lidl.bg/p/laleta/p66000389",
@@ -14925,18 +14013,6 @@
     "validUntil": "06.12",
     "url": "https://www.lidl.bg/p/longanisa/p11137373",
     "imageUrl": "https://www.lidl.bg/assets/gcp325ffea9a8034d44a570c3f62b9e96bd.png",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Lidl:11586138",
-    "name": "Лютеница 305 g",
-    "store": "Lidl",
-    "oldPrice": 2.29,
-    "price": 1.89,
-    "validFrom": "09.11",
-    "validUntil": "06.12",
-    "url": "https://www.lidl.bg/p/lytenita/p11586138",
-    "imageUrl": "https://www.lidl.bg/assets/gcp70eeb9656aa545358424ae49f400a865.png",
     "source": "SmartPazar"
   },
   {
@@ -15708,6 +14784,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Lidl:11586138",
+    "name": "РОДНА СТРЯХА Лютеница 305 g",
+    "store": "Lidl",
+    "oldPrice": 2.29,
+    "price": 1.89,
+    "validFrom": "09.11",
+    "validUntil": "06.12",
+    "url": "https://www.lidl.bg/p/rodna-stryka-lytenita/p11586138",
+    "imageUrl": "https://www.lidl.bg/assets/gcp70eeb9656aa545358424ae49f400a865.png",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Lidl:11589573",
     "name": "РОДНА СТРЯХА Лютеница XXL 1.03 kg",
     "store": "Lidl",
@@ -16200,18 +15288,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11029989",
-    "name": "Червени ябълки за kg",
-    "store": "Lidl",
-    "oldPrice": 1.27,
-    "price": 0.68,
-    "validFrom": "23.11",
-    "validUntil": "29.11",
-    "url": "https://www.lidl.bg/p/cerveni-yb'lki/p11029989",
-    "imageUrl": "https://www.lidl.bg/assets/gcpa9c0d92947a4450db7dcdbc71ac1a6ff.jpg",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11214556",
     "name": "Червено помело бр.",
     "store": "Lidl",
@@ -16564,7 +15640,7 @@
     "name": "BARESA Пасирани домати 500 g",
     "store": "Lidl",
     "oldPrice": 1.22,
-    "price": 0.79,
+    "price": 0.56,
     "validFrom": "05.12",
     "validUntil": "06.12",
     "url": "https://www.lidl.bg/p/baresa-pasirani-domati/p11008783",
@@ -17268,30 +16344,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11313548",
-    "name": "DELUXE Деликатесен салам 200 g",
-    "store": "Lidl",
-    "oldPrice": null,
-    "price": 3.99,
-    "validFrom": "30.11",
-    "validUntil": "06.12",
-    "url": "https://www.lidl.bg/p/deluxe-delikatesen-salam/p11313548",
-    "imageUrl": "https://www.lidl.bg/assets/gcp3c1920ccee234e17960a0abccb694343.png",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Lidl:11000291",
-    "name": "DELUXE Десерт в чаша 120 g",
-    "store": "Lidl",
-    "oldPrice": null,
-    "price": 2.55,
-    "validFrom": "14.12",
-    "validUntil": "20.12",
-    "url": "https://www.lidl.bg/p/deluxe-desert-v-casa/p11000291",
-    "imageUrl": "https://www.lidl.bg/assets/gcp3947abee9e5f48aa9220706a9eff9f87.png",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11143864",
     "name": "DELUXE Десерт в чаша 2 x 60 g",
     "store": "Lidl",
@@ -17931,8 +16983,8 @@
     "id": "Lidl:11589299",
     "name": "FAMILIA Тoалетна хартия 48 бр.",
     "store": "Lidl",
-    "oldPrice": null,
-    "price": 9.2,
+    "oldPrice": 9.2,
+    "price": 7.66,
     "validFrom": "30.11",
     "validUntil": "06.12",
     "url": "https://www.lidl.bg/p/familia-toaletna-kartiy/p11589299",
@@ -17946,7 +16998,7 @@
     "oldPrice": 3.79,
     "price": 3.29,
     "validFrom": "30.11",
-    "validUntil": "24.12",
+    "validUntil": "06.12",
     "url": "https://www.lidl.bg/p/favorina-bademi-s-koledna-glazura/p11000943",
     "imageUrl": "https://www.lidl.bg/assets/gcp4dbd79fe2ff442faa17c18d2e0e83f1f.png",
     "source": "SmartPazar"
@@ -18036,18 +17088,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11030422",
-    "name": "FAVORINA Крем с канела 400 g",
-    "store": "Lidl",
-    "oldPrice": null,
-    "price": 2.55,
-    "validFrom": "16.11",
-    "validUntil": "24.12",
-    "url": "https://www.lidl.bg/p/favorina-krem-s-kanela/p11030422",
-    "imageUrl": "https://www.lidl.bg/assets/gcp7442e84cf8634e0a9b43fea8ddd13809.png",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11001894",
     "name": "FAVORINA Марципан 175 g",
     "store": "Lidl",
@@ -18090,7 +17130,7 @@
     "oldPrice": null,
     "price": 2.29,
     "validFrom": "23.11",
-    "validUntil": "24.12",
+    "validUntil": "29.11",
     "url": "https://www.lidl.bg/p/favorina-mini-solen/p11000517",
     "imageUrl": "https://www.lidl.bg/assets/gcpb8c56fb22c264c9d98617faf75247ae1.png",
     "source": "SmartPazar"
@@ -18252,11 +17292,23 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Lidl:11332611",
+    "name": "FISCHERSTOLZ Бели тигрови скариди 400 g",
+    "store": "Lidl",
+    "oldPrice": null,
+    "price": 7.99,
+    "validFrom": "30.11",
+    "validUntil": "06.12",
+    "url": "https://www.lidl.bg/p/fischerstolz-beli-tigrovi-skaridi/p11332611",
+    "imageUrl": "https://www.lidl.bg/assets/gcpe26a8343f0204c5685aa1fd622807346.png",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Lidl:11574452",
     "name": "FLORALYS Кухненска хартия опаковка",
     "store": "Lidl",
     "oldPrice": 4.08,
-    "price": 2.99,
+    "price": 2.04,
     "validFrom": "30.11",
     "validUntil": "06.12",
     "url": "https://www.lidl.bg/p/floralys-kuknenska-kartiy/p11574452",
@@ -18769,14 +17821,14 @@
   },
   {
     "id": "Lidl:11000192",
-    "name": "LENOR Омекотител 1.491 l",
+    "name": "LENOR Омекотител 1.204 l",
     "store": "Lidl",
     "oldPrice": 4.35,
     "price": 3.79,
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.lidl.bg/p/lenor-omekotitel/p11000192",
-    "imageUrl": "https://www.lidl.bg/assets/gcp489dbffd6bcc452880d5070f58fc58cb.jpg",
+    "imageUrl": "https://www.lidl.bg/assets/gcp09c226fcb193451ebabd5fa745ae886f.png",
     "source": "SmartPazar"
   },
   {
@@ -19740,18 +18792,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11030746",
-    "name": "NATURLI’ Био веган блок за мазане 200 g",
-    "store": "Lidl",
-    "oldPrice": 1.78,
-    "price": 1.39,
-    "validFrom": "09.11",
-    "validUntil": "06.12",
-    "url": "https://www.lidl.bg/p/naturli-bio-vegan-blok-za-mazane/p11030746",
-    "imageUrl": "https://www.lidl.bg/assets/gcp0465793acc1d44ffb40135ddf5407a94.png",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11251923",
     "name": "NAUTICA Маринована херинга 300 g",
     "store": "Lidl",
@@ -19773,18 +18813,6 @@
     "validUntil": "29.11",
     "url": "https://www.lidl.bg/p/nautica-norvezka-pusena-s'omga/p11008845",
     "imageUrl": "https://www.lidl.bg/assets/gcp7d2b6e5cf3bc42ef99c5cc51df0c055b.png",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Lidl:11235434",
-    "name": "NAUTICA Норвежка пушена сьомга 300 g",
-    "store": "Lidl",
-    "oldPrice": null,
-    "price": 6.89,
-    "validFrom": "30.11",
-    "validUntil": "06.12",
-    "url": "https://www.lidl.bg/p/nautica-norvezka-pusena-s'omga/p11235434",
-    "imageUrl": "https://www.lidl.bg/assets/gcp670effba276c441494524e073ba1181c.png",
     "source": "SmartPazar"
   },
   {
@@ -20661,6 +19689,30 @@
     "validUntil": "29.11",
     "url": "https://www.lidl.bg/p/ruffles-cips/p11316009",
     "imageUrl": "https://www.lidl.bg/assets/gcpd85a685fc69845be8ffbcb43c43f8c7b.png",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Lidl:11030061",
+    "name": "RYNECZEK LIDLA Круши за kg",
+    "store": "Lidl",
+    "oldPrice": 2.99,
+    "price": 1.79,
+    "validFrom": "26.11",
+    "validUntil": "29.11",
+    "url": "https://www.lidl.bg/p/ryneczek-lidla-krusi/p11030061",
+    "imageUrl": "https://www.lidl.bg/assets/gcpac32fc462787456ab7ebd5b7c1fac34c.jpg",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Lidl:11029989",
+    "name": "RYNECZEK LIDLA Червени ябълки за kg",
+    "store": "Lidl",
+    "oldPrice": 1.27,
+    "price": 0.68,
+    "validFrom": "23.11",
+    "validUntil": "29.11",
+    "url": "https://www.lidl.bg/p/ryneczek-lidla-cerveni-yb'lki/p11029989",
+    "imageUrl": "https://www.lidl.bg/assets/gcpa9c0d92947a4450db7dcdbc71ac1a6ff.jpg",
     "source": "SmartPazar"
   },
   {
@@ -33528,6 +32580,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41375413",
+    "name": "*Кренвирш Леки пак.кг",
+    "store": "T-Market",
+    "oldPrice": 8.45,
+    "price": 6.34,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144757/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40500806",
+    "name": "*Кренвирши ЕЛИТ МЕС пушени вак., кг",
+    "store": "T-Market",
+    "oldPrice": 4.75,
+    "price": 3.56,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41006397",
     "name": "*Наденица ЕЛИТ МЕС Чубрикова вак., кг",
     "store": "T-Market",
@@ -33535,6 +32611,30 @@
     "price": 2.99,
     "validFrom": "10.11",
     "validUntil": "30.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41375425",
+    "name": "*Наденица Леки пак.кг",
+    "store": "T-Market",
+    "oldPrice": 8.91,
+    "price": 6.68,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144758/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41375592",
+    "name": "*Салам ЕЛКО Сервилат Московски вак.кг",
+    "store": "T-Market",
+    "oldPrice": 14.93,
+    "price": 11.2,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
     "source": "SmartPazar"
@@ -33585,6 +32685,18 @@
     "validUntil": "30.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://glovo.dhmedia.io/image/menus-glovo/products/432fde9eea8d02de37396611ac167f7dc7923f2029e72c95563f089b37aa4f17",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41359006",
+    "name": "Биренка Нашата Трапеза нас.кг",
+    "store": "T-Market",
+    "oldPrice": 4.96,
+    "price": 3.72,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -33667,6 +32779,18 @@
     "price": 2.39,
     "validFrom": "24.11",
     "validUntil": "30.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41267021",
+    "name": "Варено-пушен св.бут ЧИФЛИКА вак.кг",
+    "store": "T-Market",
+    "oldPrice": 7.66,
+    "price": 5.75,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
     "source": "SmartPazar"
@@ -33900,6 +33024,150 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41218420",
+    "name": "Колбас ДЕЛИКАТЕС ЖИТНИЦА Хамбур. нас.кг",
+    "store": "T-Market",
+    "oldPrice": 7.66,
+    "price": 5.75,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41271860",
+    "name": "Колбас КОЛБАСО камчия 750гр",
+    "store": "T-Market",
+    "oldPrice": 3.13,
+    "price": 2.35,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41271858",
+    "name": "Колбас КОЛБАСО телешки 750гр",
+    "store": "T-Market",
+    "oldPrice": 3.13,
+    "price": 2.35,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/6865aaf4-77e6-43b4-b143-50ec6d691531.png",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41271859",
+    "name": "Колбас КОЛБАСО хамбургски 750гр",
+    "store": "T-Market",
+    "oldPrice": 3.13,
+    "price": 2.35,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40758930",
+    "name": "Колбас МИТИ камчия нас.кг",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40529531",
+    "name": "Колбас МИТИ телешки нас.кг",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40758929",
+    "name": "Колбас МИТИ хамбургски нас.кг",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40385820",
+    "name": "Колбас ТАНДЕМ камчия 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206911/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40385821",
+    "name": "Колбас ТАНДЕМ телешки 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206900/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40385822",
+    "name": "Колбас ТАНДЕМ хамбургски 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206913/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40831884",
+    "name": "Колбас KEN Телешки в ест. черво нас.кг",
+    "store": "T-Market",
+    "oldPrice": 10.73,
+    "price": 8.05,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/108236/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40790599",
+    "name": "Колбас KEN ХАМБУРГСКИ нас.кг",
+    "store": "T-Market",
+    "oldPrice": 8.46,
+    "price": 6.35,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/108238/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:40822300",
     "name": "Кр.масло DEUTSCHE MARKENBUTTER ор.,250гр",
     "store": "T-Market",
@@ -33972,6 +33240,126 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41325730",
+    "name": "Кренвирш вак.кг",
+    "store": "T-Market",
+    "oldPrice": 4.13,
+    "price": 3.1,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/136151/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41098059",
+    "name": "Кренвирш КОЛБАСО свински нас.кг",
+    "store": "T-Market",
+    "oldPrice": 5.49,
+    "price": 4.12,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40626368",
+    "name": "Кренвирш ЛЕКИ вак 3бр, 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.45,
+    "price": 2.59,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144757/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41255974",
+    "name": "Кренвирш пилешки ФЕРМАТА нас.кг",
+    "store": "T-Market",
+    "oldPrice": 4.52,
+    "price": 3.39,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40799218",
+    "name": "Кренвирш СИТИ пушен нас.кг",
+    "store": "T-Market",
+    "oldPrice": 2.89,
+    "price": 2.17,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40696395",
+    "name": "Кренвирш KEN 320гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/108237/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41398090",
+    "name": "Кренвирш KEN 680гр",
+    "store": "T-Market",
+    "oldPrice": 5.11,
+    "price": 3.83,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/108237/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41218418",
+    "name": "Кренвирши ДЕЛИКАТЕС ЖИТНИЦА нас.вак.кг",
+    "store": "T-Market",
+    "oldPrice": 8.69,
+    "price": 6.52,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/192932/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40730165",
+    "name": "Кренвирши КОЛБАСО пилешки нас.кг",
+    "store": "T-Market",
+    "oldPrice": 4.35,
+    "price": 3.26,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40509198",
+    "name": "Кренвирши ЛЕКИ нас.кг",
+    "store": "T-Market",
+    "oldPrice": 8.44,
+    "price": 6.33,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144757/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41208585",
     "name": "Кренвирши НАРОДЕН нас.кг",
     "store": "T-Market",
@@ -33993,6 +33381,18 @@
     "validUntil": "30.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/206894/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40619823",
+    "name": "Кренвирши KEN нас.кг",
+    "store": "T-Market",
+    "oldPrice": 7.36,
+    "price": 5.52,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/108237/200",
     "source": "SmartPazar"
   },
   {
@@ -34128,6 +33528,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41375473",
+    "name": "Македонска наденица КЕН пак.кг",
+    "store": "T-Market",
+    "oldPrice": 8.18,
+    "price": 6.14,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/185269/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41046406",
     "name": "Масл.масло DI PALIO Pomace 1л",
     "store": "T-Market",
@@ -34188,6 +33600,150 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41006412",
+    "name": "Наденица БОНИ луканкова удивителн нас.кг",
+    "store": "T-Market",
+    "oldPrice": 9.35,
+    "price": 7.01,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41218419",
+    "name": "Наденица ДЕЛИК. ЖИТНИЦА Макед.нас.вак.кг",
+    "store": "T-Market",
+    "oldPrice": 9.2,
+    "price": 6.9,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41221432",
+    "name": "Наденица КЕН лионска вак.,390 гр",
+    "store": "T-Market",
+    "oldPrice": 3.86,
+    "price": 2.9,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/29426/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41221433",
+    "name": "Наденица КЕН Македонска вак,390 гр",
+    "store": "T-Market",
+    "oldPrice": 3.86,
+    "price": 2.9,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41398286",
+    "name": "Наденица КОЛБАСО вак,600 гр",
+    "store": "T-Market",
+    "oldPrice": 2.89,
+    "price": 2.17,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41325453",
+    "name": "Наденица КОЛБАСО пушена нас. кг.",
+    "store": "T-Market",
+    "oldPrice": 4.42,
+    "price": 3.32,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40506573",
+    "name": "Наденица ЛЕКИ лионска вак. 400гр",
+    "store": "T-Market",
+    "oldPrice": 4.04,
+    "price": 3.03,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144758/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40614938",
+    "name": "Наденица ЛЕКИ македонска нас.кг",
+    "store": "T-Market",
+    "oldPrice": 8.91,
+    "price": 6.68,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144618/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40911284",
+    "name": "Наденица ОРЕНДА македонска нас.кг",
+    "store": "T-Market",
+    "oldPrice": 6.42,
+    "price": 4.82,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41398272",
+    "name": "Наденица Родопска вак,480 гр",
+    "store": "T-Market",
+    "oldPrice": 2.55,
+    "price": 1.91,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/192934/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40758931",
+    "name": "Наденица СИТИ св.варена нас.кг",
+    "store": "T-Market",
+    "oldPrice": 3.57,
+    "price": 2.68,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41255975",
+    "name": "Наденица ФЕРМАТА нас.кг",
+    "store": "T-Market",
+    "oldPrice": 5.71,
+    "price": 4.28,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:40619824",
     "name": "Наденица KEN лионска нас.кг",
     "store": "T-Market",
@@ -34197,6 +33753,78 @@
     "validUntil": "30.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/29426/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40619825",
+    "name": "Наденица KEN македонска нас.кг",
+    "store": "T-Market",
+    "oldPrice": 8.18,
+    "price": 6.14,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/185269/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41191072",
+    "name": "Паста за зъби COLGATE Adv. Charcoal 75мл",
+    "store": "T-Market",
+    "oldPrice": 2.91,
+    "price": 2.18,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/140688/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41325351",
+    "name": "Паста за зъби COLGATE CavityProtect 75мл",
+    "store": "T-Market",
+    "oldPrice": 1.61,
+    "price": 1.21,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/198441/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41273629",
+    "name": "Паста за зъби COLGATE Maxfresh blue 75мл",
+    "store": "T-Market",
+    "oldPrice": 2.91,
+    "price": 2.18,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/98120/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41191073",
+    "name": "Паста за зъби COLGATE MaxWhCharcoal 75ml",
+    "store": "T-Market",
+    "oldPrice": 3.79,
+    "price": 2.84,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/176242/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41322855",
+    "name": "Паста за зъби COLGATE Whitening 75мл",
+    "store": "T-Market",
+    "oldPrice": 1.61,
+    "price": 1.21,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/198441/200",
     "source": "SmartPazar"
   },
   {
@@ -34245,6 +33873,18 @@
     "validUntil": "30.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/197277/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41322126",
+    "name": "Паста за зъбиCOLGATE triple action 75мл",
+    "store": "T-Market",
+    "oldPrice": 1.61,
+    "price": 1.21,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/197168/200",
     "source": "SmartPazar"
   },
   {
@@ -34404,6 +34044,102 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41311651",
+    "name": "Родопска Наденица ЧЕХ нас.кг",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.45,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41218416",
+    "name": "Салам БОНИ шпек за сандвичи вак. 330г",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.45,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/31142/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40523547",
+    "name": "Салам ЕЛИТ МЕС Бургас дълъг нас.кг",
+    "store": "T-Market",
+    "oldPrice": 14.69,
+    "price": 11.02,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41348117",
+    "name": "Салам ЕЛКО Родопски нас.кг",
+    "store": "T-Market",
+    "oldPrice": 14.3,
+    "price": 10.73,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41048273",
+    "name": "Салам МАДЖАРОВ Бургас, 260гр",
+    "store": "T-Market",
+    "oldPrice": 4.99,
+    "price": 3.74,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/201055/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40517073",
+    "name": "Салам НАРОДЕН камчия 320 г",
+    "store": "T-Market",
+    "oldPrice": 2.92,
+    "price": 2.19,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40514944",
+    "name": "Салам НАРОДЕН телешки 320 г",
+    "store": "T-Market",
+    "oldPrice": 2.92,
+    "price": 2.19,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40514945",
+    "name": "Салам НАРОДЕН хамбургски 320 г",
+    "store": "T-Market",
+    "oldPrice": 2.92,
+    "price": 2.19,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41219591",
     "name": "Салам НАШАТА ТРАПЕЗА Шпек Бургас 300г",
     "store": "T-Market",
@@ -34416,6 +34152,78 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:40838709",
+    "name": "Салам ОРЕХИТЕ Бургас гастро нас.кг",
+    "store": "T-Market",
+    "oldPrice": 19.07,
+    "price": 14.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144614/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41208586",
+    "name": "Салам ОРЕХИТЕ Шпек гастро нас.кг",
+    "store": "T-Market",
+    "oldPrice": 19.07,
+    "price": 14.3,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144635/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41221708",
+    "name": "Салам Сервилат Московски ЕЛКО нас.кг",
+    "store": "T-Market",
+    "oldPrice": 14.79,
+    "price": 11.09,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40799222",
+    "name": "Салам СИТИ сух шпек дълъг нас.кг",
+    "store": "T-Market",
+    "oldPrice": 6.13,
+    "price": 4.6,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41301440",
+    "name": "Салам ТЪРНОВ Бургас 300 г",
+    "store": "T-Market",
+    "oldPrice": 3.46,
+    "price": 2.6,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40906772",
+    "name": "Салам ТЪРНОВ шпеков нас.кг",
+    "store": "T-Market",
+    "oldPrice": 12.69,
+    "price": 9.52,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:40724571",
     "name": "Салам ЧОРБАДЖ.МЕЗЕ сух шпек 300гр",
     "store": "T-Market",
@@ -34423,6 +34231,42 @@
     "price": 1.99,
     "validFrom": "24.11",
     "validUntil": "30.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41221706",
+    "name": "Салам Шпек Бургас ЕЛКО нас.кг",
+    "store": "T-Market",
+    "oldPrice": 14.28,
+    "price": 10.71,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41256306",
+    "name": "Салам KOSTELEC Ловджийски 500гр",
+    "store": "T-Market",
+    "oldPrice": 8.18,
+    "price": 6.14,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41255961",
+    "name": "Салам KOSTELEC Highland 700гр",
+    "store": "T-Market",
+    "oldPrice": 8.18,
+    "price": 6.14,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
     "source": "SmartPazar"
@@ -34548,6 +34392,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41375424",
+    "name": "Хамбургски колбас ЖИТНИЦА 500 г",
+    "store": "T-Market",
+    "oldPrice": 4.34,
+    "price": 3.26,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41342184",
     "name": "Хляб ЗЛАТНА ДОБРУДЖА ръжен тостер 500г",
     "store": "T-Market",
@@ -34581,6 +34437,42 @@
     "validUntil": "30.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41046186",
+    "name": "Четка за зъби COLGATE 360 black 2бр",
+    "store": "T-Market",
+    "oldPrice": 4.46,
+    "price": 3.35,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/126574/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40016180",
+    "name": "Четка за зъби COLGATE Extra Clean 2бр",
+    "store": "T-Market",
+    "oldPrice": 1.82,
+    "price": 1.37,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/128565/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40014311",
+    "name": "Четка за зъби COLGATE Zig-Zag Мedium 1бр",
+    "store": "T-Market",
+    "oldPrice": 2.08,
+    "price": 1.56,
+    "validFrom": "27.11",
+    "validUntil": "26.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/128567/200",
     "source": "SmartPazar"
   },
   {
@@ -34653,6 +34545,102 @@
     "validUntil": "30.11",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/110520/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41301462",
+    "name": "Шпек ПЕРЕЛИК гастро нас.кг",
+    "store": "T-Market",
+    "oldPrice": 15,
+    "price": 11.25,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41358970",
+    "name": "Шпек Сандвич ПЕРЕЛИК нас. кг",
+    "store": "T-Market",
+    "oldPrice": 15,
+    "price": 11.25,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41396155",
+    "name": "Шпек ТЪРНОВ Гастро вакуум. кг.",
+    "store": "T-Market",
+    "oldPrice": 12.99,
+    "price": 9.74,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41390434",
+    "name": "Шпек Фермата гастро нас.кг",
+    "store": "T-Market",
+    "oldPrice": 10.76,
+    "price": 8.07,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41260001",
+    "name": "Шунка КЕН жарена вита нас.кг",
+    "store": "T-Market",
+    "oldPrice": 11.24,
+    "price": 8.43,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41325067",
+    "name": "Шунка КОЛБАСО свинска 800г",
+    "store": "T-Market",
+    "oldPrice": 4.96,
+    "price": 3.72,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40734809",
+    "name": "Шунка ТАНДЕМ 300гр",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.45,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206888/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40831887",
+    "name": "Шунка KEN 300 гр.",
+    "store": "T-Market",
+    "oldPrice": 3.57,
+    "price": 2.68,
+    "validFrom": "28.11",
+    "validUntil": "29.11",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/31113/200",
     "source": "SmartPazar"
   },
   {

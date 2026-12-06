@@ -48,30 +48,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100059631",
-    "name": "7 Days Max/7 Days Double Max Кроасан различни видове 70 - 92 г",
-    "store": "Kaufland",
-    "oldPrice": 0.81,
-    "price": 0.53,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00059631_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100059628",
-    "name": "7 DAYS MAX/7 DAYS DOUBLE MAX Кроасан различни вкусове 92 г",
-    "store": "Kaufland",
-    "oldPrice": 0.81,
-    "price": 0.53,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/7622201393632_BG_P-1",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100059090",
     "name": "Авокадо",
     "store": "Kaufland",
@@ -348,18 +324,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:103100920",
-    "name": "ББП Кьопоолу 540 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 1.53,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800203741192_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120674238",
     "name": "ББП Лютеница Първомайски оркестър 310 г",
     "store": "Kaufland",
@@ -489,18 +453,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/238_20684982_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100029027",
-    "name": "Бони Кренвирши 300 г",
-    "store": "Kaufland",
-    "oldPrice": 2.45,
-    "price": 1.83,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800779037903_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -780,18 +732,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100089311",
-    "name": "Брей! Кренвирши Стара планина 280 г",
-    "store": "Kaufland",
-    "oldPrice": 2.35,
-    "price": 1.76,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4049726005315_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100112432",
     "name": "Брей! Къдрава маруля Клас: I",
     "store": "Kaufland",
@@ -1008,18 +948,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100082394",
-    "name": "Булгарче Кисело мляко 400 г",
-    "store": "Kaufland",
-    "oldPrice": 0.75,
-    "price": 0.55,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/283_00082394_1_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100100605",
     "name": "Булкарто Бланширани картофи замразени 1 кг",
     "store": "Kaufland",
@@ -1125,18 +1053,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00033309_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:109700061",
-    "name": "Бяло зеле Клас: I",
-    "store": "Kaufland",
-    "oldPrice": 0.65,
-    "price": 0.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2830130000000_BG_P-1",
     "source": "SmartPazar"
   },
   {
@@ -1257,18 +1173,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800030731151_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120132053",
-    "name": "Веган кроасан с пълнеж кайсия 85 г",
-    "store": "Kaufland",
-    "oldPrice": 0.51,
-    "price": 0.33,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20132053C_P",
     "source": "SmartPazar"
   },
   {
@@ -1476,30 +1380,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100037596",
-    "name": "Градус Кренвирши 320 г",
-    "store": "Kaufland",
-    "oldPrice": 1.53,
-    "price": 1.14,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/234_00037596_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100056968",
-    "name": "Градус Цяло пиле с две цели бутчета",
-    "store": "Kaufland",
-    "oldPrice": 3.52,
-    "price": 2.45,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2869610000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:109700781",
     "name": "Гранадила",
     "store": "Kaufland",
@@ -1545,18 +1425,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/1528_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120807834",
-    "name": "Двуцветен кроасан горски плод 73 г",
-    "store": "Kaufland",
-    "oldPrice": 0.49,
-    "price": 0.31,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20807834_P",
     "source": "SmartPazar"
   },
   {
@@ -2424,18 +2292,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120351543",
-    "name": "Електрическа помпа за вода",
-    "store": "Kaufland",
-    "oldPrice": 5.62,
-    "price": 2.49,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20351543_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:106400090",
     "name": "Електрическа скара",
     "store": "Kaufland",
@@ -2481,18 +2337,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2854780000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100064777",
-    "name": "Елит Мес Кренвирши Царевец 1 кг",
-    "store": "Kaufland",
-    "oldPrice": 2.69,
-    "price": 2.01,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00064777_P",
     "source": "SmartPazar"
   },
   {
@@ -2892,18 +2736,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100059153",
-    "name": "Ивет Кренвирши от пилешко месо",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 1.91,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2822510000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120994302",
     "name": "Игра Вярно или невярно",
     "store": "Kaufland",
@@ -3045,18 +2877,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00104422_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100100077",
-    "name": "Кайма от свинско месо от свежата витрина",
-    "store": "Kaufland",
-    "oldPrice": 4.59,
-    "price": 3.59,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2805000000000_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -3225,30 +3045,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2802680000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100040194",
-    "name": "КЕН Кренвирши 300 г",
-    "store": "Kaufland",
-    "oldPrice": 3.73,
-    "price": 2.79,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800211981726_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100200700",
-    "name": "КЕН Кренвирши 320 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800211980019_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -3600,18 +3396,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120124736",
-    "name": "Кроасан от бретцелово тесто 68 г",
-    "store": "Kaufland",
-    "oldPrice": 0.46,
-    "price": 0.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20124736C_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100099492",
     "name": "Кроасан различни видове 55 г",
     "store": "Kaufland",
@@ -3621,126 +3405,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00099492_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120676449",
-    "name": "Кроасан с 24% масло от нашата пекарна 55 г",
-    "store": "Kaufland",
-    "oldPrice": 0.45,
-    "price": 0.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/152_2020676449C_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120822700",
-    "name": "Кроасан с бадемов пълнеж от нашата пекарна 80 г",
-    "store": "Kaufland",
-    "oldPrice": 0.3,
-    "price": 0.19,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20822700_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120902047",
-    "name": "Кроасан с бекон и яйца 110 г",
-    "store": "Kaufland",
-    "oldPrice": 1.94,
-    "price": 1.26,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20902047",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120928248",
-    "name": "Кроасан с крем брюле и масло 90 г",
-    "store": "Kaufland",
-    "oldPrice": 0.89,
-    "price": 0.57,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/9147_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120829341",
-    "name": "Кроасан с крем шамфъстък 90 г",
-    "store": "Kaufland",
-    "oldPrice": 0.56,
-    "price": 0.36,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3122_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120906124",
-    "name": "Кроасан с нуга крем и лешници 86 г",
-    "store": "Kaufland",
-    "oldPrice": 0.76,
-    "price": 0.49,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00053918_P-2",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120900010",
-    "name": "Кроасан с песто и сушени домати 110 г",
-    "store": "Kaufland",
-    "oldPrice": 1.83,
-    "price": 1.18,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/FR_Backwaren_20900010a_Pesto_20Mozzarella_20Croissant-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120904495",
-    "name": "Кроасан с пуешки кренвирш 95 г",
-    "store": "Kaufland",
-    "oldPrice": 0.92,
-    "price": 0.59,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/9427_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120751865",
-    "name": "Кроасан с шамфъстък от нашата пекарна 78 г",
-    "store": "Kaufland",
-    "oldPrice": 0.46,
-    "price": 0.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4049727021314_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100051214",
-    "name": "Кроасан с шунка и кашкавал от нашата пекарна 95 г",
-    "store": "Kaufland",
-    "oldPrice": 0.91,
-    "price": 0.59,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00051214B_P",
     "source": "SmartPazar"
   },
   {
@@ -3801,30 +3465,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/09702410_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100109785",
-    "name": "КФМ Виенски кренвирши Чиста храна 220 г",
-    "store": "Kaufland",
-    "oldPrice": 3.59,
-    "price": 2.69,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/234_00109785_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100089641",
-    "name": "КФМ Кренвирши Бейби Чиста Храна 140 г",
-    "store": "Kaufland",
-    "oldPrice": 2.39,
-    "price": 1.79,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800202640915_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -3909,18 +3549,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20829544_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100201564",
-    "name": "Леки Кренвирши 300 г",
-    "store": "Kaufland",
-    "oldPrice": 3.39,
-    "price": 2.54,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800206521326_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -4464,18 +4092,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120278460",
-    "name": "Мегдана Кренвирши",
-    "store": "Kaufland",
-    "oldPrice": 3.09,
-    "price": 2.31,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/234_20278460_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120349067",
     "name": "Мегдана Лионски колбас различни видове 900 г",
     "store": "Kaufland",
@@ -4632,18 +4248,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120322317",
-    "name": "Миникроасан с масло 25 г",
-    "store": "Kaufland",
-    "oldPrice": 0.25,
-    "price": 0.16,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/9365_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120348419",
     "name": "Минипоничка с глазура 26 г",
     "store": "Kaufland",
@@ -4713,18 +4317,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/7622300218195_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120819938",
-    "name": "Многозърнест кроасан от нашата пекарна 65 г",
-    "store": "Kaufland",
-    "oldPrice": 0.45,
-    "price": 0.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20819938C_P",
     "source": "SmartPazar"
   },
   {
@@ -5037,18 +4629,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/09700133_P-2",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100094710",
-    "name": "Народен Кренвирши от свинско месо 300 г",
-    "store": "Kaufland",
-    "oldPrice": 2.89,
-    "price": 2.16,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800047762995_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -5388,18 +4968,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120282879",
-    "name": "Орехите Шпек различни видове 600 г",
-    "store": "Kaufland",
-    "oldPrice": 11.99,
-    "price": 7.69,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20282879_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120822615",
     "name": "Орехите Шпек Сандвич 450 г",
     "store": "Kaufland",
@@ -5649,18 +5217,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/01000431_A",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100036657",
-    "name": "Пиринско Бира 1,2 л PET",
-    "store": "Kaufland",
-    "oldPrice": 1.2,
-    "price": 0.84,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00036657_P",
     "source": "SmartPazar"
   },
   {
@@ -6213,18 +5769,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/263_00099600_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:109700782",
-    "name": "Райска ябълка",
-    "store": "Kaufland",
-    "oldPrice": 0.99,
-    "price": 0.45,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/09700782B_P-1",
     "source": "SmartPazar"
   },
   {
@@ -7224,30 +6768,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100201246",
-    "name": "Тандем Кренвирши 250 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800837413304_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120349459",
-    "name": "Тандем Кренвирши Стара планина 320 г",
-    "store": "Kaufland",
-    "oldPrice": 4.6,
-    "price": 3.45,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800837402438_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100087635",
     "name": "Тандем Луканка или суджук 160 - 170 г",
     "store": "Kaufland",
@@ -7257,18 +6777,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800837436327_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120347656",
-    "name": "Тандем Миникренвирши 200 г",
-    "store": "Kaufland",
-    "oldPrice": 3.06,
-    "price": 2.29,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20347656_P",
     "source": "SmartPazar"
   },
   {
@@ -7968,18 +7476,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:100047673",
-    "name": "Чоки Кренвирши от пилешко месо 280 г",
-    "store": "Kaufland",
-    "oldPrice": 1.94,
-    "price": 1.45,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800211980699_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:109700177",
     "name": "Чушки Сиврия",
     "store": "Kaufland",
@@ -8553,18 +8049,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20985068_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100064179",
-    "name": "ALEAS Маслиново масло екстра върджин 1 л",
-    "store": "Kaufland",
-    "oldPrice": 30.66,
-    "price": 15.33,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800051302644_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -10533,30 +10017,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20757524",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120659684",
-    "name": "Bref WC ароматизатор 5x50гр или 6х50гр",
-    "store": "Kaufland",
-    "oldPrice": 6.64,
-    "price": 4.99,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/9000101592368_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120658545",
-    "name": "Bref WC блокче промопакет 6 x 50 г или 5 x 50 г",
-    "store": "Kaufland",
-    "oldPrice": 6.64,
-    "price": 4.99,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/9000101591965_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -16764,18 +16224,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120806515",
-    "name": "K-Blue Bay Филе от сьомга с подправки различни видове 250 г",
-    "store": "Kaufland",
-    "oldPrice": 6.64,
-    "price": 4.99,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5906259711481_23P-1",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120674709",
     "name": "K-Carinura Суха храна за котки различни видове 800 г",
     "store": "Kaufland",
@@ -16845,30 +16293,6 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20835551_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120279142",
-    "name": "K-Classic Кренвирши 750 г",
-    "store": "Kaufland",
-    "oldPrice": 3.85,
-    "price": 2.88,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20279142_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120285166",
-    "name": "K-Classic Кренвирши с 83% свинско месо 200 г",
-    "store": "Kaufland",
-    "oldPrice": 1.53,
-    "price": 1.14,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20285166_P",
     "source": "SmartPazar"
   },
   {
@@ -16953,18 +16377,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/DE20603159_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:103001226",
-    "name": "K-Classic Пасирани домати 500 г",
-    "store": "Kaufland",
-    "oldPrice": 1.12,
-    "price": 0.56,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4300175630146_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -17529,18 +16941,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/DE20603160_P-1",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120804594",
-    "name": "Kроасан с канела 63 г",
-    "store": "Kaufland",
-    "oldPrice": 0.2,
-    "price": 0.13,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20804594_P-1",
     "source": "SmartPazar"
   },
   {
@@ -22428,30 +21828,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120756269",
-    "name": "NESCAFE Разтворимо кафе 2 в 1 или 3 в 1 8 - 17 г",
-    "store": "Kaufland",
-    "oldPrice": 0.28,
-    "price": 0.14,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/493_20756269",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100078650",
-    "name": "NESCAFE Разтворимо кафе 3 в 1 или 2 в 1",
-    "store": "Kaufland",
-    "oldPrice": 0.28,
-    "price": 0.14,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/59945345_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120745812",
     "name": "Nescafe Разтворимо кафе 3в1 310 г",
     "store": "Kaufland",
@@ -25872,18 +25248,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120933686",
-    "name": "Purina ONE Суха храна за котки различни видове 750 г",
-    "store": "Kaufland",
-    "oldPrice": 4.19,
-    "price": 3.99,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/8445291800618_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100109052",
     "name": "PYREX Купа с капак Cook&Freezе",
     "store": "Kaufland",
@@ -26289,18 +25653,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/LRES_INT_RBED_250_6Pack_close_ambient",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100060388",
-    "name": "REINERT Кренвирши Меченце 180 г",
-    "store": "Kaufland",
-    "oldPrice": 2.86,
-    "price": 2.14,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4006229019041_BG_P-1",
     "source": "SmartPazar"
   },
   {
@@ -28344,30 +27696,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120974333",
-    "name": "Suchard Шоколадови бонбони различни видове",
-    "store": "Kaufland",
-    "oldPrice": 6.39,
-    "price": 3.69,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/7622202832789_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:120871115",
-    "name": "Suchard Шоколадови бонбони различни видове 234 - 276 г",
-    "store": "Kaufland",
-    "oldPrice": 6.39,
-    "price": 3.69,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00081012_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100052334",
     "name": "Sunny dog Суха храна за кучета 10 кг",
     "store": "Kaufland",
@@ -29997,18 +29325,6 @@
     "validUntil": "06.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/631_20336332",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100401406",
-    "name": "Weideglück Млечен десерт 1 кг",
-    "store": "Kaufland",
-    "oldPrice": 3.52,
-    "price": 2.59,
-    "validFrom": "02.12",
-    "validUntil": "05.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00401406_P",
     "source": "SmartPazar"
   },
   {

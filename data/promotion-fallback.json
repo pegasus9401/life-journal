@@ -2076,18 +2076,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:109700105",
-    "name": "Краставици Клас: I",
-    "store": "Kaufland",
-    "oldPrice": 2.59,
-    "price": 1.79,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2830240000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:104000573",
     "name": "Крина Леща 500 г",
     "store": "Kaufland",
@@ -4872,18 +4860,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:109700141",
-    "name": "Ягоди 250 г",
-    "store": "Kaufland",
-    "oldPrice": 3.99,
-    "price": 2.99,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4049726004806_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:102200280",
     "name": "Ямболска гроздова 40% vol 0,7 л",
     "store": "Kaufland",
@@ -6780,6 +6756,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Kaufland:120609990",
+    "name": "Coca Cola Газирана напитка различни видове 2 x 1,5 л",
+    "store": "Kaufland",
+    "oldPrice": null,
+    "price": 2.16,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5449000018496_BG_P",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Kaufland:120938219",
     "name": "COCA-COLA Пуловер S - XXL",
     "store": "Kaufland",
@@ -7464,15 +7452,27 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:102303412",
-    "name": "Derby Газирана напитка различни видове 3 л PET",
+    "id": "Kaufland:102303414",
+    "name": "Derby Газирана напитка различни вкусове 3 л PET",
     "store": "Kaufland",
     "oldPrice": 1.02,
     "price": 0.75,
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800103481037_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/538_02303414",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Kaufland:102303413",
+    "name": "Derby Газирирана напитка различни вкусове",
+    "store": "Kaufland",
+    "oldPrice": 1.02,
+    "price": 0.75,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/02303413_P",
     "source": "SmartPazar"
   },
   {
@@ -8796,18 +8796,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120098972",
-    "name": "Finish Таблетки за съдомиялна 100 и 120бр. различни видове Quantum Lemon 120 бр. или Ultimate 0% и Ultimate Lemon 100 бр.",
-    "store": "Kaufland",
-    "oldPrice": null,
-    "price": 19.93,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20098972_P-1",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:120266158",
     "name": "Finish Таблетки за съдомиялна избрани видове 90 - 120 бр.",
     "store": "Kaufland",
@@ -8817,6 +8805,18 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20266158_P",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Kaufland:120098972",
+    "name": "Finish Таблетки за съдомиялна различни видове Quantum Lemon 120 бр. или Ultimate 0% и Ultimate Lemon 100 бр.",
+    "store": "Kaufland",
+    "oldPrice": null,
+    "price": 19.93,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20098972_P-1",
     "source": "SmartPazar"
   },
   {
@@ -11409,6 +11409,18 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00015342_P",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Kaufland:120894069",
+    "name": "Lindt Lindor Бонбони корнет тирамису 200 г",
+    "store": "Kaufland",
+    "oldPrice": 7.15,
+    "price": 5.29,
+    "validFrom": "23.11",
+    "validUntil": "20.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20894069_P",
     "source": "SmartPazar"
   },
   {
@@ -17064,18 +17076,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:120885796",
-    "name": "STR8 Мъжки подаръчен комплект различни видове",
-    "store": "Kaufland",
-    "oldPrice": 14.99,
-    "price": 9.99,
-    "validFrom": "23.11",
-    "validUntil": "20.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5201314996927_BG_P",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:104703784",
     "name": "STR8 Мъжки подаръчен комплект различни видове",
     "store": "Kaufland",
@@ -17085,6 +17085,18 @@
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/644_04703784_P",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Kaufland:120885796",
+    "name": "STR8 Мъжки подаръчен комплект различни видове",
+    "store": "Kaufland",
+    "oldPrice": 14.99,
+    "price": 9.99,
+    "validFrom": "23.11",
+    "validUntil": "20.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5201314996927_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -18360,6 +18372,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Kaufland:100093961",
+    "name": "Zlaten Rozhen Червено вино 0,75 л",
+    "store": "Kaufland",
+    "oldPrice": 7.39,
+    "price": 5.29,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800500042145_BG_P-1",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Kaufland:100093932",
     "name": "Zlaten Rozhen Червено, бяло вино или розе",
     "store": "Kaufland",
@@ -18369,6 +18393,18 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00093932_P",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Kaufland:100093931",
+    "name": "Zlaten Rozhen Червено, бяло вино или розе различни сортове",
+    "store": "Kaufland",
+    "oldPrice": 7.39,
+    "price": 5.29,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00093931_P",
     "source": "SmartPazar"
   },
   {
@@ -19368,18 +19404,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11007427",
-    "name": "Таблетки за съдомиялна 120 бр.",
-    "store": "Lidl",
-    "oldPrice": null,
-    "price": 18.99,
-    "validFrom": "07.12",
-    "validUntil": "14.02",
-    "url": "https://www.lidl.bg/p/tabletki-za-s'domiylna/p11007427",
-    "imageUrl": "https://www.lidl.bg/assets/gcpc4b731164ba241b4b8f19205268adaef.jpg",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11450457",
     "name": "ФАМИЛИЯ Фини точени кори 2 x 400 g",
     "store": "Lidl",
@@ -19449,18 +19473,6 @@
     "validUntil": "14.02",
     "url": "https://www.lidl.bg/p/cerveni-yb'lki-v-opakovka/p11150834",
     "imageUrl": "https://www.lidl.bg/assets/gcp0c6dee8636b3479db2ceb48e8675e4f1.jpg",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Lidl:11029989",
-    "name": "Червени ябълки за kg",
-    "store": "Lidl",
-    "oldPrice": 1.27,
-    "price": 0.79,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.lidl.bg/p/cerveni-yb'lki/p11029989",
-    "imageUrl": "https://www.lidl.bg/assets/gcpa9c0d92947a4450db7dcdbc71ac1a6ff.jpg",
     "source": "SmartPazar"
   },
   {
@@ -19968,15 +19980,15 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11128804",
+    "id": "Lidl:11128802",
     "name": "CRIVIT Ски яке бр.",
     "store": "Lidl",
     "oldPrice": null,
     "price": 69.99,
     "validFrom": "07.12",
     "validUntil": "13.12",
-    "url": "https://www.lidl.bg/p/crivit-ski-yke/p11128804",
-    "imageUrl": "https://www.lidl.bg/assets/gcp74d51cd140ba45b9a30e549bf33357c0.png",
+    "url": "https://www.lidl.bg/p/crivit-ski-yke/p11128802",
+    "imageUrl": "https://www.lidl.bg/assets/gcp7fceaeb0cd82435ca775182fbd3e89f0.png",
     "source": "SmartPazar"
   },
   {
@@ -20949,6 +20961,18 @@
     "validUntil": "13.12",
     "url": "https://www.lidl.bg/p/ferrero-rocher-sokoladovi-bonboni/p11809175",
     "imageUrl": "https://www.lidl.bg/assets/gcp6b4ef788e57c45acaaf30ae36d06e99b.png",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Lidl:11007427",
+    "name": "FINISH Таблетки за съдомиялна 120 бр.",
+    "store": "Lidl",
+    "oldPrice": null,
+    "price": 18.99,
+    "validFrom": "07.12",
+    "validUntil": "14.02",
+    "url": "https://www.lidl.bg/p/finish-tabletki-za-s'domiylna/p11007427",
+    "imageUrl": "https://www.lidl.bg/assets/gcpc4b731164ba241b4b8f19205268adaef.jpg",
     "source": "SmartPazar"
   },
   {
@@ -22176,6 +22200,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Lidl:11029989",
+    "name": "RYNECZEK LIDLA Червени ябълки за kg",
+    "store": "Lidl",
+    "oldPrice": 1.27,
+    "price": 0.79,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.lidl.bg/p/ryneczek-lidla-cerveni-yb'lki/p11029989",
+    "imageUrl": "https://www.lidl.bg/assets/gcpa9c0d92947a4450db7dcdbc71ac1a6ff.jpg",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Lidl:11083964",
     "name": "SENSIPLAST Комплект за първа помощ",
     "store": "Lidl",
@@ -22704,6 +22740,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:247105929",
+    "name": "7 Days Bake rolls 150 г",
+    "store": "Billa",
+    "oldPrice": 1.38,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:245473934",
+    "name": "Авокадо Хас 1 бр.",
+    "store": "Billa",
+    "oldPrice": 0.99,
+    "price": 0.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/56c1b644-6c21-45cf-8691-f6343bd34f65.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:213723023",
+    "name": "Алуминиев тиган със стъклен капак, 28 см",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 11.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:286950488",
     "name": "Арбанаси Варено пушено филе",
     "store": "Billa",
@@ -22713,6 +22785,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219034915",
+    "name": "Ариана бира мултипак 5 + 1 х 0,5 л",
+    "store": "Billa",
+    "oldPrice": 4.43,
+    "price": 2.75,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/109875/200",
     "source": "SmartPazar"
   },
   {
@@ -22728,6 +22812,90 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:270724817",
+    "name": "Баница с тиква 175 г",
+    "store": "Billa",
+    "oldPrice": 1.43,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/99966/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297490280",
+    "name": "Баничка със сирене или със сирене и спанак 120 г",
+    "store": "Billa",
+    "oldPrice": 1.03,
+    "price": 0.45,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/94515/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:238733802",
+    "name": "Белииса кашкавал от краве мляко 400 г",
+    "store": "Billa",
+    "oldPrice": 7.15,
+    "price": 3.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/165833/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:250926678",
+    "name": "Болярче Краве сирене",
+    "store": "Billa",
+    "oldPrice": 10.07,
+    "price": 6.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:279494092",
+    "name": "Бони Бирени пръчици от",
+    "store": "Billa",
+    "oldPrice": 15.08,
+    "price": 10.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/31696/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:236291222",
+    "name": "Бони Жарена вита шунка",
+    "store": "Billa",
+    "oldPrice": 14.31,
+    "price": 9.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:292082548",
+    "name": "Бони Сръбска Наденица",
+    "store": "Billa",
+    "oldPrice": 13.7,
+    "price": 8.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/86263/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:290984321",
     "name": "Бони Чорбаджийски пръчици 160 г",
     "store": "Billa",
@@ -22737,6 +22905,126 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/33112/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:242135041",
+    "name": "Боровец Кексче 30 г",
+    "store": "Billa",
+    "oldPrice": 0.3,
+    "price": 0.25,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/65283/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:263233612",
+    "name": "Боровец Обикновени вафли 630 г",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 2.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/74298/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:263886518",
+    "name": "Бочко Мокри кърпи 84 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": 1.84,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/178021/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:203444428",
+    "name": "Българска ферма Пресен пилешки бут цял",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/96012/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:278478956",
+    "name": "Българска ферма Свински гърди с кост нарязани",
+    "store": "Billa",
+    "oldPrice": 8.09,
+    "price": 5.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/84112/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:258517127",
+    "name": "Българска ферма Свински уши",
+    "store": "Billa",
+    "oldPrice": 4.99,
+    "price": 3.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/189099/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:205466160",
+    "name": "Велика Лютеница едросмляна 515 г",
+    "store": "Billa",
+    "oldPrice": 5.87,
+    "price": 4.25,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/191270/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:242339868",
+    "name": "Веселина Руска салата без консерванти 400 г",
+    "store": "Billa",
+    "oldPrice": 3.15,
+    "price": 2.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:246277468",
+    "name": "Винпром Велико Търново Ябълков оцет 700 мл",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:237492876",
+    "name": "Вита Хляб Фитнес 400 г",
+    "store": "Billa",
+    "oldPrice": 2.19,
+    "price": 1.95,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/107254/200",
     "source": "SmartPazar"
   },
   {
@@ -22752,6 +23040,114 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:267993711",
+    "name": "Горна баня минерална вода 1,5 л",
+    "store": "Billa",
+    "oldPrice": 0.61,
+    "price": 0.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144886/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:256664037",
+    "name": "Гранде кебапче",
+    "store": "Billa",
+    "oldPrice": 0.98,
+    "price": 0.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:269052498",
+    "name": "Грейпфрут",
+    "store": "Billa",
+    "oldPrice": 1.39,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:231241068",
+    "name": "Гъби бейби печурки 300 г",
+    "store": "Billa",
+    "oldPrice": 1.79,
+    "price": 1.45,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/178320/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:281679322",
+    "name": "Делиа Кайма от пуешко месо 400 г",
+    "store": "Billa",
+    "oldPrice": 3.99,
+    "price": 2.55,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/94672/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:206666945",
+    "name": "Деметра Телешко шкембе 700 г",
+    "store": "Billa",
+    "oldPrice": 5.45,
+    "price": 4.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:296454219",
+    "name": "Детство мое Обикновени бисквити 200 г",
+    "store": "Billa",
+    "oldPrice": 0.95,
+    "price": 0.86,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/142337/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:291323095",
+    "name": "Дилбер Кашкавал от краве мляко",
+    "store": "Billa",
+    "oldPrice": 11.29,
+    "price": 8.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:289526562",
+    "name": "Димитър Димитър Маджаров Кашкавал от краве мляко БДС 380 г Български държавен стандарт",
+    "store": "Billa",
+    "oldPrice": 7.15,
+    "price": 5.45,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/113496/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:289562847",
     "name": "Димитър Маджаров Луканка",
     "store": "Billa",
@@ -22761,6 +23157,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/49476/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:203319385",
+    "name": "Домати розови",
+    "store": "Billa",
+    "oldPrice": 3.25,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/207758/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:275476667",
+    "name": "Дончево яйца от подово оглеждани кокошки, размер M - 10 броя в опаковка",
+    "store": "Billa",
+    "oldPrice": 3.04,
+    "price": 2.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/181358/200",
     "source": "SmartPazar"
   },
   {
@@ -22776,6 +23196,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:227321872",
+    "name": "Еко Мес Мини сушеница слайс XXL 300 г",
+    "store": "Billa",
+    "oldPrice": 5.87,
+    "price": 3.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/51637969-0b0b-412a-a42e-4b5dbfe7e11e.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:294817599",
     "name": "Еко Мес Промо пакет шунка слайс, пилешко филе слайс и свинско филе слайс 300 г",
     "store": "Billa",
@@ -22788,6 +23220,234 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:263347566",
+    "name": "Еко Мес Салам закуска 400 г",
+    "store": "Billa",
+    "oldPrice": 6.64,
+    "price": 3.85,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/192926/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:234685447",
+    "name": "Елена Кисело мляко 2% 400 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.78,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/75445/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:258630644",
+    "name": "Елко Родопски салам",
+    "store": "Billa",
+    "oldPrice": 13.8,
+    "price": 10.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:275818978",
+    "name": "Емайлирана форма за печене, 29 см",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 6.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/68872/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:254634029",
+    "name": "Емайлирана форма за печене, 35 см",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 8.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/68872/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:230881080",
+    "name": "Загорка бира 0,5 л",
+    "store": "Billa",
+    "oldPrice": 0.95,
+    "price": 0.55,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/128731/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232033645",
+    "name": "Захира бяла захар 1 кг",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.6,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/207015/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:201459976",
+    "name": "Здравец Кисело мляко 3,6% 500 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219963180",
+    "name": "Ида Торта с крем тиква 370 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 4.09,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:236302323",
+    "name": "Кадена вечеря - тамян, свещ, въглен 1 комплект",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 3.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/205811/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219991786",
+    "name": "Кайма пакетче 250 г",
+    "store": "Billa",
+    "oldPrice": 0.78,
+    "price": 0.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:263501265",
+    "name": "Каламата Джъмбо маслини 181 - 200",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 7.81,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/192366/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:259427356",
+    "name": "Калиакра Слънчогледово олио първа преса 1 л",
+    "store": "Billa",
+    "oldPrice": 2.04,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/104737/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:203796777",
+    "name": "Карнобатска Ракия гроздова 1 л",
+    "store": "Billa",
+    "oldPrice": 10.7,
+    "price": 7.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:212342125",
+    "name": "Картофи жълти мити Произход - Франция",
+    "store": "Billa",
+    "oldPrice": 1.19,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/94563/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:242461254",
+    "name": "Картофи зиг-заг",
+    "store": "Billa",
+    "oldPrice": 8.18,
+    "price": 5.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:275413620",
+    "name": "Кашкавал пане",
+    "store": "Billa",
+    "oldPrice": 16,
+    "price": 11.75,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/186343/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:246944859",
+    "name": "Кашкавалка 120 г",
+    "store": "Billa",
+    "oldPrice": 0.86,
+    "price": 0.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:201872687",
+    "name": "Кашу печено",
+    "store": "Billa",
+    "oldPrice": 17.89,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/196576/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:200000914",
     "name": "Кен Деликатесен салам 300 г",
     "store": "Billa",
@@ -22797,6 +23457,54 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/108073/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:241202023",
+    "name": "Кен Кренвирши 320 г",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 2.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:208378407",
+    "name": "Киви",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:274063432",
+    "name": "Кисело зеле с боб",
+    "store": "Billa",
+    "oldPrice": 8.93,
+    "price": 6.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/102410/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:252102815",
+    "name": "Клементини",
+    "store": "Billa",
+    "oldPrice": 1.44,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -22824,6 +23532,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:255379268",
+    "name": "Коледна звезда саксия Ф10,5* 1 бр.",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 3.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/205742/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:215099041",
     "name": "Коледна фигура Лешникотрошач, 38 см",
     "store": "Billa",
@@ -22845,6 +23565,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/204293/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:202681616",
+    "name": "Комплект ароматизатор и ароматна свещ",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 3.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/202356/200",
     "source": "SmartPazar"
   },
   {
@@ -22884,6 +23616,186 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:202901698",
+    "name": "Крадецът на ябълки сайдер 0,5 л",
+    "store": "Billa",
+    "oldPrice": 1.24,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:287073949",
+    "name": "Кроасан с шоколадо-лешников пълнеж 80 г",
+    "store": "Billa",
+    "oldPrice": 0.76,
+    "price": 0.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/174598/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:285534183",
+    "name": "Круши Конферънс",
+    "store": "Billa",
+    "oldPrice": 2.58,
+    "price": 1.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/96889/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:269159405",
+    "name": "Купа и чаша от порцелан с коледни мотиви, 2 части",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 9.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:295879282",
+    "name": "Кутии за съхранение с коледни мотиви, 4 броя",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 5.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:255563515",
+    "name": "КФМ Филе Елена слайс 100 г",
+    "store": "Billa",
+    "oldPrice": 3.95,
+    "price": 2.95,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/193170/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:223372389",
+    "name": "Кълцана бирена наденичка",
+    "store": "Billa",
+    "oldPrice": 0.89,
+    "price": 0.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:245408974",
+    "name": "Късмети за баница Отвори и прочети 15 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/205810/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:247476285",
+    "name": "Лаврак филе Произход - Гърция",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 19.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/89191/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:271251041",
+    "name": "Лимони",
+    "store": "Billa",
+    "oldPrice": 1.49,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/6bd82d59-65aa-4c41-a980-a7ba6124b320.jpg",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:241984697",
+    "name": "Мероне Извара 400 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.73,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/138178/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:263984670",
+    "name": "Мини фитнес багета 55 г",
+    "store": "Billa",
+    "oldPrice": 0.3,
+    "price": 0.22,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:293761377",
+    "name": "Мираж Бисквити 178 г",
+    "store": "Billa",
+    "oldPrice": 1.94,
+    "price": 1.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/36978/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:287364926",
+    "name": "Млечен шоколад 80 г",
+    "store": "Billa",
+    "oldPrice": 1.22,
+    "price": 0.75,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/140750/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:271744128",
+    "name": "Молерите Луканка Панагюрска слайс 150 г",
+    "store": "Billa",
+    "oldPrice": 5.11,
+    "price": 3.85,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/181446/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:235130251",
     "name": "Молерите Промо пакет Луканка Панагюрска слайс 150 г и Филе Елена слайс 150 г",
     "store": "Billa",
@@ -22892,6 +23804,138 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:226296410",
+    "name": "Молерите Суджук домашен, телешки или дивечов 170 г",
+    "store": "Billa",
+    "oldPrice": 6.33,
+    "price": 4.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/113632/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:200323587",
+    "name": "Моркови Градините в с. Голямо Враново",
+    "store": "Billa",
+    "oldPrice": 0.99,
+    "price": 0.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:225444368",
+    "name": "Наденица от кълцано свинско месо",
+    "store": "Billa",
+    "oldPrice": 1.43,
+    "price": 0.95,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/198969/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:254855178",
+    "name": "Нар 1 бр.",
+    "store": "Billa",
+    "oldPrice": 0.99,
+    "price": 0.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:289775598",
+    "name": "Нашенци Колбас тип Телешки или Хамбургски 800 г",
+    "store": "Billa",
+    "oldPrice": 3.49,
+    "price": 2.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:274592266",
+    "name": "Нашенци Филе Елена",
+    "store": "Billa",
+    "oldPrice": 25.99,
+    "price": 14.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232406321",
+    "name": "Нелис Карамелени или медени вафли 192 г",
+    "store": "Billa",
+    "oldPrice": 2.06,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/39729/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:263145770",
+    "name": "Обичам Варена селска Наденица с чубрица 400 г",
+    "store": "Billa",
+    "oldPrice": 4.49,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:268157883",
+    "name": "Обичам Кашкавалена извара 500 г",
+    "store": "Billa",
+    "oldPrice": 1.95,
+    "price": 1.65,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:276989423",
+    "name": "Обичам Сладко от зрели смокини 230 г",
+    "store": "Billa",
+    "oldPrice": 2.09,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:217323484",
+    "name": "Обичам Цедено кисело мляко 500 г",
+    "store": "Billa",
+    "oldPrice": 2.19,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -22920,6 +23964,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:296170880",
+    "name": "Орехите Салам Шпеков или Бургас 230 г",
+    "store": "Billa",
+    "oldPrice": 4.89,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144635/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:229546986",
     "name": "Орехите Суджук Добруджански или телешки 160 г",
     "store": "Billa",
@@ -22929,6 +23985,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/144626/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:286793296",
+    "name": "Орехите Сушеница Добруджанска 180 г",
+    "store": "Billa",
+    "oldPrice": 5.69,
+    "price": 3.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144601/200",
     "source": "SmartPazar"
   },
   {
@@ -22944,6 +24012,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:250263616",
+    "name": "Ориз с гъби",
+    "store": "Billa",
+    "oldPrice": 7.41,
+    "price": 6.15,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:227359564",
+    "name": "Охлювче с канела 70 г",
+    "store": "Billa",
+    "oldPrice": 0.46,
+    "price": 0.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:232433367",
     "name": "Панетоне с парченца шоколад 500 г",
     "store": "Billa",
@@ -22953,6 +24045,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/207680/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297835657",
+    "name": "Панирани пилешки крила Kentucky Style Box 600 г",
+    "store": "Billa",
+    "oldPrice": 6.19,
+    "price": 4.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -22980,6 +24084,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:202307501",
+    "name": "Петрохан",
+    "store": "Billa",
+    "oldPrice": 6.64,
+    "price": 4.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:253574942",
+    "name": "Печено пиле",
+    "store": "Billa",
+    "oldPrice": 7.15,
+    "price": 5.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:271000848",
+    "name": "Пещерска Ракия Отлежала 1 л",
+    "store": "Billa",
+    "oldPrice": 12.16,
+    "price": 8.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/181281/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:294381246",
     "name": "Пещерска Ракия Отлежала 1 л + чаша 1 опаковка",
     "store": "Billa",
@@ -22988,6 +24128,66 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297780988",
+    "name": "Пикант Трейд Пилешко роле с топено сирене 1 бр.",
+    "store": "Billa",
+    "oldPrice": 0.71,
+    "price": 0.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:245091662",
+    "name": "Пилешко бутче Crispy",
+    "store": "Billa",
+    "oldPrice": 12.49,
+    "price": 9.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:298766066",
+    "name": "Пица с пуешко филе и кисели краставички 220 г",
+    "store": "Billa",
+    "oldPrice": 1.53,
+    "price": 1.09,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:291842067",
+    "name": "Плескавица по сръбски",
+    "store": "Billa",
+    "oldPrice": 2.4,
+    "price": 1.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:202294406",
+    "name": "Плюшена възглавница, 40 см, различни мотиви",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -23040,6 +24240,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:242826285",
+    "name": "Поничка с пълнеж шоколад и поръска захар 60 г",
+    "store": "Billa",
+    "oldPrice": 0.69,
+    "price": 0.55,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:255006504",
     "name": "Порцеланова чаша 360 мл и купа 600 мл 1 комплект",
     "store": "Billa",
@@ -23049,6 +24261,186 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/109907/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219688298",
+    "name": "Права баница със сирене 200 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.17,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144642/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:246196978",
+    "name": "Престиж Суха паста 300 г",
+    "store": "Billa",
+    "oldPrice": 2.75,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/47546/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:205594938",
+    "name": "Пчелинъ Липов пчелен мед 900 г",
+    "store": "Billa",
+    "oldPrice": 9.56,
+    "price": 7.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/79048/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:220535461",
+    "name": "Пшенично-ръжен хляб с квас 420 г",
+    "store": "Billa",
+    "oldPrice": 2.29,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144952/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:258855382",
+    "name": "Пърленка 160 г",
+    "store": "Billa",
+    "oldPrice": 0.54,
+    "price": 0.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232869287",
+    "name": "Реколта Туршия плик 400 г",
+    "store": "Billa",
+    "oldPrice": 2.99,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:258785886",
+    "name": "Саяна Кисело мляко 3,6% 400 г",
+    "store": "Billa",
+    "oldPrice": 0.95,
+    "price": 0.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/166044/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297303356",
+    "name": "Саяна прясно мляко 3% 1 л",
+    "store": "Billa",
+    "oldPrice": 1.84,
+    "price": 1.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/175297/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:266986048",
+    "name": "Свински бут без кост",
+    "store": "Billa",
+    "oldPrice": 6.75,
+    "price": 3.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/192318/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:262173351",
+    "name": "Селска питка с чубрица и сминдух 300 г",
+    "store": "Billa",
+    "oldPrice": 1.1,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:206827195",
+    "name": "сок круша и ябълка 3 л",
+    "store": "Billa",
+    "oldPrice": 5.11,
+    "price": 3.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/141802/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:265140254",
+    "name": "Соколово Варено пушено филе",
+    "store": "Billa",
+    "oldPrice": 8.38,
+    "price": 6.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:295888806",
+    "name": "София Мел Брашно за баници 1 кг",
+    "store": "Billa",
+    "oldPrice": 1.2,
+    "price": 0.95,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:229570459",
+    "name": "София Мел Пълнозърнесто брашно",
+    "store": "Billa",
+    "oldPrice": 1.27,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:269574349",
+    "name": "Спагети Болонезе",
+    "store": "Billa",
+    "oldPrice": 11.5,
+    "price": 8.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -23136,6 +24528,66 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:227427387",
+    "name": "Тандем Пушена свинска рибица",
+    "store": "Billa",
+    "oldPrice": 17.89,
+    "price": 10.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/207708/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:298739719",
+    "name": "Телешка кайма 450 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.16,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/91342/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219804153",
+    "name": "Тиква Матилда",
+    "store": "Billa",
+    "oldPrice": 0.79,
+    "price": 0.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/53405/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:200867624",
+    "name": "Топ Топ Царска туршия",
+    "store": "Billa",
+    "oldPrice": 7.66,
+    "price": 4.6,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/123625/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:251103278",
+    "name": "Траки Пукани люти чушки рибки 270 г",
+    "store": "Billa",
+    "oldPrice": 2.04,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:223459074",
     "name": "Траяна макси ябълка и канела 220 г",
     "store": "Billa",
@@ -23145,6 +24597,54 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:294003949",
+    "name": "Троя Тунквана вафла 28 г",
+    "store": "Billa",
+    "oldPrice": 0.28,
+    "price": 0.21,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/207274/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:296730433",
+    "name": "Фамилия точени кори 500 г",
+    "store": "Billa",
+    "oldPrice": 2.34,
+    "price": 1.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/149594/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:218800680",
+    "name": "Ханове Луканка 550 г",
+    "store": "Billa",
+    "oldPrice": 8.69,
+    "price": 4.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:216891325",
+    "name": "Чаша с коледен мотив, 325 мл",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/204916/200",
     "source": "SmartPazar"
   },
   {
@@ -23160,6 +24660,102 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:289011915",
+    "name": "Черни маслини супер супер мамут",
+    "store": "Billa",
+    "oldPrice": 8.34,
+    "price": 4.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/206460/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:237714983",
+    "name": "Чех Агнешки кебапчета 400 г",
+    "store": "Billa",
+    "oldPrice": 3.99,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:201845662",
+    "name": "Чех Кайма от свинско месо Стара Планина 500 г",
+    "store": "Billa",
+    "oldPrice": 3.86,
+    "price": 2.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:265739695",
+    "name": "Чорапи с коледни мотиви, размери 35/38-43/46, 1 чифт",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 3.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:293865248",
+    "name": "Чудо Вафлена торта с фъстъци 165 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:298090809",
+    "name": "Шлумбергера саксия Ф9* 1 бр.",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232187479",
+    "name": "Шуменско бира 2 л",
+    "store": "Billa",
+    "oldPrice": 1.8,
+    "price": 1.25,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/120483/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:274307646",
+    "name": "Ябълки Златна превъзходна",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/207927/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:228443526",
     "name": "Absolut Водка 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -23169,6 +24765,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/06c2ca89-5a1b-4339-b0b9-f404e2c82a6b.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232702792",
+    "name": "Activia с плодове 280 г",
+    "store": "Billa",
+    "oldPrice": 1.37,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -23184,6 +24792,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:223647112",
+    "name": "Almondy Торта замразена 400 г",
+    "store": "Billa",
+    "oldPrice": 7.66,
+    "price": 5.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/139114/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:228762724",
     "name": "Amos Peelerz Snowflake 65 г",
     "store": "Billa",
@@ -23193,6 +24813,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:269323784",
+    "name": "Angel's Вино 3 л",
+    "store": "Billa",
+    "oldPrice": 15.13,
+    "price": 10.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/175153/200",
     "source": "SmartPazar"
   },
   {
@@ -23208,6 +24840,66 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:231385712",
+    "name": "Aquafresh Fresh & Minty Паста за зъби 125 мл",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.14,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/102299/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:290754857",
+    "name": "Ariel Гел за пране 60 пранета или Гел капсули 44 бр. 1 опаковка 1 изпиране = 0,22 € / 60 пранета, 0,29 € / 44 пранета",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/198224/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297863846",
+    "name": "Arla Крем сирене за мазане 200 г",
+    "store": "Billa",
+    "oldPrice": 2.55,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/194881/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:253964897",
+    "name": "Arriva Зелеви листа 1680 г",
+    "store": "Billa",
+    "oldPrice": 4.09,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219462529",
+    "name": "Aspasia негазирана напитка 2 л",
+    "store": "Billa",
+    "oldPrice": 1.69,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:290953723",
     "name": "Axe Мъжки комплект Dark Temptation дезодорант 150 мл + душ гел 250 мл",
     "store": "Billa",
@@ -23217,6 +24909,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:262477919",
+    "name": "Babatzim Узо 0,7 л",
+    "store": "Billa",
+    "oldPrice": 10.73,
+    "price": 7.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/130389/200",
     "source": "SmartPazar"
   },
   {
@@ -23253,6 +24957,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:288694228",
+    "name": "Batiste Сух шампоан за коса 200 мл",
+    "store": "Billa",
+    "oldPrice": 6.13,
+    "price": 3.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/208957/200",
     "source": "SmartPazar"
   },
   {
@@ -23304,6 +25020,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:206454758",
+    "name": "Belino Кроасан с какаов крем, череша или double милфей 80 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.51,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:228800133",
     "name": "Bernard Тъмна Бира 0,5 л",
     "store": "Billa",
@@ -23313,6 +25041,42 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/89567/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:205867878",
+    "name": "Billa Балсамов оцет от Модена 500 мл Защитено географско указание",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 2.09,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/89253/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:220431748",
+    "name": "Billa Бебешки мокри кърпи с капак 64 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": 1.03,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/132896/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:229165105",
+    "name": "Billa Бекон слайс 200 г",
+    "store": "Billa",
+    "oldPrice": 2.9,
+    "price": 2.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -23328,6 +25092,282 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:299617007",
+    "name": "Billa Булгур 500 г",
+    "store": "Billa",
+    "oldPrice": 1.09,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:298274561",
+    "name": "Billa Газирана напитка 1 л -",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.86,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/184885/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:237110110",
+    "name": "Billa Грана падано настъргано 125 г",
+    "store": "Billa",
+    "oldPrice": 3.27,
+    "price": 2.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/85177/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:208843005",
+    "name": "Billa Гъби цели 280 г",
+    "store": "Billa",
+    "oldPrice": 2.55,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/41598/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:210385200",
+    "name": "Billa Двоен доматен концентрат 140 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.86,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:244434659",
+    "name": "Billa Зеленчуци мексикански микс 340 г",
+    "store": "Billa",
+    "oldPrice": 1.94,
+    "price": 1.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/131501/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:284371541",
+    "name": "Billa Йодирана морска сол 1 кг -",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.67,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/127258/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232229319",
+    "name": "Billa Картофи замразени 1 кг",
+    "store": "Billa",
+    "oldPrice": 2.55,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/99091/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297632646",
+    "name": "Billa Киноа 300 г",
+    "store": "Billa",
+    "oldPrice": 1.94,
+    "price": 1.45,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:277311134",
+    "name": "Billa Кисело мляко 2% 400 г",
+    "store": "Billa",
+    "oldPrice": 0.6,
+    "price": 0.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/184195/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:245765589",
+    "name": "Billa Кокосово мляко 400 мл",
+    "store": "Billa",
+    "oldPrice": 2.55,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/190986/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:224838511",
+    "name": "Billa Кус Кус 500 г",
+    "store": "Billa",
+    "oldPrice": 1.29,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:270297036",
+    "name": "Billa Маслини каламата без костилка 100 г",
+    "store": "Billa",
+    "oldPrice": 1.99,
+    "price": 1.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/192366/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:281565901",
+    "name": "Billa Паста 500 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.01,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:278222754",
+    "name": "Billa Подправки 11-52 г",
+    "store": "Billa",
+    "oldPrice": 1.26,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219401634",
+    "name": "Billa Прошуто крудо слайс 90 г",
+    "store": "Billa",
+    "oldPrice": 2.4,
+    "price": 1.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/196085/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:214862743",
+    "name": "Billa Риба тон парченца в собствен сос или слънчогледово олио 185 г",
+    "store": "Billa",
+    "oldPrice": 2.81,
+    "price": 1.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/127657/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:227849567",
+    "name": "Billa Руло от крема сирене 100 г",
+    "store": "Billa",
+    "oldPrice": 2.49,
+    "price": 1.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/139942/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:238094015",
+    "name": "Billa Селска шунка слайс 330 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.68,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:236661931",
+    "name": "Billa скир 500 г",
+    "store": "Billa",
+    "oldPrice": 1.94,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:267571894",
+    "name": "Billa Спагети с доматен сос или със сос четири сирена 400 г или 315 г 1 опаковка",
+    "store": "Billa",
+    "oldPrice": 2.49,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:289216042",
+    "name": "Billa Тоалетна хартия 3 пласта 16 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": 6.54,
+    "price": 5.11,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/191771/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:296569469",
+    "name": "Billa Фует 150 г",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 2.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/dad7875b-5d55-4876-ab0f-d91e4c103186.png",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:201780592",
     "name": "Billa Холандска гауда 450 г Защитено географско указание",
     "store": "Billa",
@@ -23337,6 +25377,42 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:278521091",
+    "name": "Billa Чипс 150 г",
+    "store": "Billa",
+    "oldPrice": 1.27,
+    "price": 1.05,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:243208472",
+    "name": "Billa Шпеков кобас слайс 100 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.56,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/143618/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:254745301",
+    "name": "Billa Шпеков колбас 500 г",
+    "store": "Billa",
+    "oldPrice": 5.82,
+    "price": 4.65,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/111933/200",
     "source": "SmartPazar"
   },
   {
@@ -23540,6 +25616,18 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:287738887",
+    "name": "Billa Premium Джолан с кост су вид 650 г",
+    "store": "Billa",
+    "oldPrice": 6.64,
+    "price": 5.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -24144,6 +26232,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:241319111",
+    "name": "Billa Premium Тигрови скариди замразени 450 г",
+    "store": "Billa",
+    "oldPrice": 8.69,
+    "price": 6.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:234389258",
     "name": "Billa Premium Тирамису 500 г",
     "store": "Billa",
@@ -24288,6 +26388,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:238048098",
+    "name": "Billa Premium Cookies с Лешников крем 200 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.6,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/9b3adb89-de79-4f05-85bc-6a0e65225d3f.png",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:228802551",
     "name": "Billa Premium Prosecco Brut 0,75 л Сорт - Глера. Произход - Италия. Температура на консумация 6 - 10°C",
     "store": "Billa",
@@ -24296,6 +26408,30 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:225666228",
+    "name": "Bingo Гел за пране 50 пранета 1 изпиране = 0,10 € / 50 пранета",
+    "store": "Billa",
+    "oldPrice": 10.22,
+    "price": 4.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:217095964",
+    "name": "Bingo Универсални почистващи кърпи 96 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": 3.59,
+    "price": 2.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -24312,6 +26448,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:286849701",
+    "name": "Bon Via Чери домати Рома 250 г",
+    "store": "Billa",
+    "oldPrice": 1.78,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:218961419",
+    "name": "Borkoni Качамак 500 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.86,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:283414715",
+    "name": "Bref Power Aktiv Тоалетно блокче 3х50 г",
+    "store": "Billa",
+    "oldPrice": 5.49,
+    "price": 3.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/126907/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:202742780",
     "name": "Budweiser dark бира 0,5 л",
     "store": "Billa",
@@ -24324,6 +26496,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:270255793",
+    "name": "Bulcons Лютеничко Лютеница 260 г",
+    "store": "Billa",
+    "oldPrice": 1.79,
+    "price": 1.25,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/35f7f098-d8dc-4258-907a-440929fb1184.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:282770059",
+    "name": "Bulcons Първомай лютеница 265 г",
+    "store": "Billa",
+    "oldPrice": 1.88,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/35f7f098-d8dc-4258-907a-440929fb1184.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:232851173",
     "name": "Bushmills Ирландско уиски 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -24333,6 +26529,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/187885/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:218548806",
+    "name": "Bushmills Ирландско Уиски 1 л",
+    "store": "Billa",
+    "oldPrice": 25.05,
+    "price": 16.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/82203/200",
     "source": "SmartPazar"
   },
   {
@@ -24432,6 +26640,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:286827627",
+    "name": "Chef is… Боб или нахут 540 г",
+    "store": "Billa",
+    "oldPrice": 1.78,
+    "price": 1.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/191572/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:275587775",
     "name": "Chivas Regal Уиски 12YO 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -24441,6 +26661,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:280487681",
+    "name": "Cif Абразивен препарат 500 мл",
+    "store": "Billa",
+    "oldPrice": 3.4,
+    "price": 2.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/192595/200",
     "source": "SmartPazar"
   },
   {
@@ -24468,6 +26700,90 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:240474332",
+    "name": "Clever Ананас на шайби в натурален сок 825 г",
+    "store": "Billa",
+    "oldPrice": 2.96,
+    "price": 2.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:221972951",
+    "name": "Clever енергийна напитка 0,250 л",
+    "store": "Billa",
+    "oldPrice": 0.4,
+    "price": 0.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/00e4aaff-57b9-4ffd-b5e8-cd7d3009c1eb.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:230776547",
+    "name": "Clever Захар 1 кг",
+    "store": "Billa",
+    "oldPrice": 1.02,
+    "price": 0.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:282197308",
+    "name": "Clever Консерва за кучета 1240 г -",
+    "store": "Billa",
+    "oldPrice": 2.02,
+    "price": 1.42,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297563647",
+    "name": "Clever пуканки със сол или масло 3 х 100 г",
+    "store": "Billa",
+    "oldPrice": 1.37,
+    "price": 1.15,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:281193764",
+    "name": "Clever Червен пипер 140 г",
+    "store": "Billa",
+    "oldPrice": 1.43,
+    "price": 1.09,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:215639532",
+    "name": "Coca-Cola газирана напитка 2 л",
+    "store": "Billa",
+    "oldPrice": 1.97,
+    "price": 1.37,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/f4396afe-3eed-444b-a943-3e93a36d31c3.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:255882059",
     "name": "Coca-Cola газирана напитка 2 х 1,5 л",
     "store": "Billa",
@@ -24492,6 +26808,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:214826149",
+    "name": "Coccolino Омекотител 2 x 74 пранета",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 7.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/201434/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:240278193",
+    "name": "Colgate Max White Паста за зъби 75 мл или Colgate Slim Soft Четка за зъби 1 бр.",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.15,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/140688/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:270816103",
+    "name": "Compass Пастет Апетит или гъши 180 г",
+    "store": "Billa",
+    "oldPrice": 1.63,
+    "price": 1.15,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/130441/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:240981035",
     "name": "Contello Prosecco Frizzante DOC Магнум бутилка 1,5 л",
     "store": "Billa",
@@ -24501,6 +26853,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:245738923",
+    "name": "Corona бира 0,33 л",
+    "store": "Billa",
+    "oldPrice": 1.84,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/197769/200",
     "source": "SmartPazar"
   },
   {
@@ -24516,6 +26880,78 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:233149292",
+    "name": "Darbo Конфитюр ягода 450 г",
+    "store": "Billa",
+    "oldPrice": 4.99,
+    "price": 3.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:242955494",
+    "name": "Deroni Доматено пюре 265 г",
+    "store": "Billa",
+    "oldPrice": 1.78,
+    "price": 1.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:251246915",
+    "name": "Deroni Лютеница едросмляна Горнотракийска 520 г",
+    "store": "Billa",
+    "oldPrice": 4.09,
+    "price": 2.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/60908/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:295353673",
+    "name": "Detelina's Печен белен фъстък с морска сол 160 г",
+    "store": "Billa",
+    "oldPrice": 1.27,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/150079/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:299692602",
+    "name": "Deutche Markenbutter краве масло 250 г",
+    "store": "Billa",
+    "oldPrice": 3.79,
+    "price": 1.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/30366/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:208298927",
+    "name": "Devin изворна вода мултипак 6 х 1,8 л",
+    "store": "Billa",
+    "oldPrice": 3.57,
+    "price": 2.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/124698/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:261392521",
     "name": "Dickie Камион за игра с включени 8 колички и аксесоари, 65 см",
     "store": "Billa",
@@ -24525,6 +26961,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:243644094",
+    "name": "Dilios Одеяло Atlas, 150 x 200 см",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:242067634",
+    "name": "Discreet Дамски превръзки 60 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.68,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/143694/200",
     "source": "SmartPazar"
   },
   {
@@ -24549,6 +27009,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/175374/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:256635209",
+    "name": "Domestos Почистващ препарат 750 мл",
+    "store": "Billa",
+    "oldPrice": 3.89,
+    "price": 2.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/90230/200",
     "source": "SmartPazar"
   },
   {
@@ -24804,6 +27276,222 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:283576103",
+    "name": "Elit Sweets Сладкиш Маркизите 72 г",
+    "store": "Billa",
+    "oldPrice": 0.76,
+    "price": 0.61,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:251547906",
+    "name": "Emeka Тоалетна хартия 3 пласта 32+8 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 8.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/163442/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:205823624",
+    "name": "Emine Вино 0,75 л",
+    "store": "Billa",
+    "oldPrice": 7.98,
+    "price": 3.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/140094/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:261279346",
+    "name": "Energizer Max батерии алкални 3+1 бр. в опаковка, размер АА или ААА",
+    "store": "Billa",
+    "oldPrice": 4.29,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:293628040",
+    "name": "Ennstaler Синьо сирене",
+    "store": "Billa",
+    "oldPrice": 18.25,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:282536032",
+    "name": "Eti Солети с чили и лайм 50 г",
+    "store": "Billa",
+    "oldPrice": 0.59,
+    "price": 0.45,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/191299/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:229649279",
+    "name": "Every Day Дамски превръзки 18 бр. в опаковка, 1 опаковка",
+    "store": "Billa",
+    "oldPrice": 3.48,
+    "price": 2.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/186893/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:218333589",
+    "name": "Fa Дезодорант спрей 150 мл или рол-он 50мл различни аромати 1 бр.",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.55,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/206077/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:295660701",
+    "name": "Fairy Препарат за съдове 1,350 л",
+    "store": "Billa",
+    "oldPrice": 5.01,
+    "price": 3.55,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/186900/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:252877220",
+    "name": "Fairy All In 1 Капсули за съдомиялна 116 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": 34.25,
+    "price": 20.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:246511125",
+    "name": "Familia Кухненска ролка 3 пласта 12 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 5.62,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/191373/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:202076747",
+    "name": "Familia сладолед 433 - 470 г",
+    "store": "Billa",
+    "oldPrice": 3.88,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/189880/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:211663079",
+    "name": "Fantasy Food Картофено кюфте със сирене",
+    "store": "Billa",
+    "oldPrice": 0.79,
+    "price": 0.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:244056776",
+    "name": "Felix Пауч за котки 12 бр. x 85 г",
+    "store": "Billa",
+    "oldPrice": 6.03,
+    "price": 3.88,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:211123795",
+    "name": "Filippo Berio Маслиново масло Extra Virgin 750 мл",
+    "store": "Billa",
+    "oldPrice": 13.59,
+    "price": 6.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/b35b3cd5-b8bb-4e43-9afb-66ceb4b16267.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:239341828",
+    "name": "Finish Сол за съдомиялна 1,5 кг, изплакваща течност 800 мл или почистващи капсули за съдомиялна 3 бр.",
+    "store": "Billa",
+    "oldPrice": 6.98,
+    "price": 4.6,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/103896/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:263335131",
+    "name": "Finish Таблетки за съдомиялна Quantum All in 1 100 бр. или Ultimate 80 бр.1 опаковка",
+    "store": "Billa",
+    "oldPrice": 23.51,
+    "price": 19.93,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:221608575",
+    "name": "Finlandia Водка 1 л",
+    "store": "Billa",
+    "oldPrice": 16.87,
+    "price": 12.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/139970/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:218408544",
     "name": "Finlandia Водка 1,75 л",
     "store": "Billa",
@@ -24813,6 +27501,42 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/125272/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:206162611",
+    "name": "Fishy Скумрия в доматен сос 160 г",
+    "store": "Billa",
+    "oldPrice": 1.66,
+    "price": 0.85,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:219866378",
+    "name": "Fit Spo Десерт Flap Jack Боровинка 80 г",
+    "store": "Billa",
+    "oldPrice": 1.31,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:293003514",
+    "name": "Fitness Зърнена закуска шоколад 375 г",
+    "store": "Billa",
+    "oldPrice": 4.7,
+    "price": 3.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/164563/200",
     "source": "SmartPazar"
   },
   {
@@ -24852,6 +27576,54 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:250355826",
+    "name": "Friskies Суха храна за котки с пиле 1,5 кг",
+    "store": "Billa",
+    "oldPrice": 6.33,
+    "price": 4.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/191939/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:227742919",
+    "name": "Gala Wiener Extra мляно кафе 250 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:251204268",
+    "name": "Gentleman Jack Уиски 0,7 л",
+    "store": "Billa",
+    "oldPrice": 34,
+    "price": 24.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/83380/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:282669577",
+    "name": "Gillette Blue 3 Самобръсначка 6+2 бр. ножчета",
+    "store": "Billa",
+    "oldPrice": 11.75,
+    "price": 8.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/109346/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:235304332",
     "name": "Gillette Fusion 5 Мъжки комплект самобръсначка + ножче + гел за бръснене 200 мл",
     "store": "Billa",
@@ -24885,6 +27657,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/113112/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:220509988",
+    "name": "Glade Комплект коледни свещи, 4 броя",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:282795787",
+    "name": "Glenfiddich Уиски 12YO 0,7 л",
+    "store": "Billa",
+    "oldPrice": 46.69,
+    "price": 33.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/206103/200",
     "source": "SmartPazar"
   },
   {
@@ -24924,6 +27720,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:217037912",
+    "name": "Grant's Уиски 0,7 л",
+    "store": "Billa",
+    "oldPrice": 15.33,
+    "price": 10.22,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/206105/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:210457818",
     "name": "Grant's Уиски 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -24945,6 +27753,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/134457/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:209201658",
+    "name": "Grill Party Бургер Black Angus 300 г",
+    "store": "Billa",
+    "oldPrice": 4.52,
+    "price": 3.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:282335953",
+    "name": "Grill Party Свински врат с кост маринован 700 г",
+    "store": "Billa",
+    "oldPrice": 5.62,
+    "price": 4.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -25008,6 +27840,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:276340690",
+    "name": "Head & Shoulders Шампоан против пърхот 625 мл",
+    "store": "Billa",
+    "oldPrice": 9.66,
+    "price": 6.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/165455/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:208621795",
+    "name": "Heineken бира 0,33 л",
+    "store": "Billa",
+    "oldPrice": 1.07,
+    "price": 0.85,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/66167/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:271324629",
     "name": "Heineken бира мултипак 8 х 0,33 л",
     "store": "Billa",
@@ -25020,6 +27876,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:208960144",
+    "name": "Heinz Печен боб в доматен сос 415 г",
+    "store": "Billa",
+    "oldPrice": 2.45,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/39818/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:274945280",
     "name": "Highland Queen Уиски 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -25028,6 +27896,30 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:221005530",
+    "name": "Hochland Сирене за сандвичи 140 г",
+    "store": "Billa",
+    "oldPrice": 2.5,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/200078/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:271167214",
+    "name": "Hochland Сирене котидж 180 г",
+    "store": "Billa",
+    "oldPrice": 1.99,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -25092,6 +27984,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:237385315",
+    "name": "Jim Beam Бърбън 1 л",
+    "store": "Billa",
+    "oldPrice": 22.49,
+    "price": 13.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/137611/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:258760468",
     "name": "Johnnie Walker Уиски Black Label 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -25136,6 +28040,30 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:278344379",
+    "name": "Kesper Дъски за рязане, 4 броя",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 12.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:208316955",
+    "name": "Kesper Купа с лешникотрошачка 1 бр.",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 7.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -25188,6 +28116,114 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:217775622",
+    "name": "Kit Kat Шоколад 99 г",
+    "store": "Billa",
+    "oldPrice": 2.35,
+    "price": 1.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/174312/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:234378178",
+    "name": "Krina Боб гигант 540 г",
+    "store": "Billa",
+    "oldPrice": 1.99,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/153249/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:297596254",
+    "name": "Krina Боб Мунг 500 г",
+    "store": "Billa",
+    "oldPrice": 1.79,
+    "price": 1.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/185759/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:264984971",
+    "name": "Krina Капия печена белена без оцет 680 г",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 2.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:280763177",
+    "name": "Krina Леща Екстра, Фина и Френска 500 г",
+    "store": "Billa",
+    "oldPrice": 1.94,
+    "price": 1.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/184405/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:241684726",
+    "name": "Krina Нахут 500 г",
+    "store": "Billa",
+    "oldPrice": 1.79,
+    "price": 1.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/155398/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:250922488",
+    "name": "Krina Ориз Балдо 1 кг",
+    "store": "Billa",
+    "oldPrice": 3.52,
+    "price": 2.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/202139/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:277665736",
+    "name": "Krina Ориз жасмин 500 г AG",
+    "store": "Billa",
+    "oldPrice": 1.46,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/153262/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:215036338",
+    "name": "Krina Ориз Balance 800 г",
+    "store": "Billa",
+    "oldPrice": 2.55,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/185750/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:201710072",
     "name": "Kuchenmeister Коледен щолен 200 г",
     "store": "Billa",
@@ -25224,6 +28260,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:296665644",
+    "name": "La Provincia Прясно филе от пиле, хранено предимно с царевица",
+    "store": "Billa",
+    "oldPrice": 11.24,
+    "price": 7.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:258115387",
     "name": "Lambertz Музикална кутия с джинджифилови сладки 150 г",
     "store": "Billa",
@@ -25244,6 +28292,30 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:259018673",
+    "name": "Lavazza Кафе на Зърна Suerte 1 кг",
+    "store": "Billa",
+    "oldPrice": 18.24,
+    "price": 14.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/80677/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:299928247",
+    "name": "Le Conserve Della Nonna Сос за паста с босилек 350 г",
+    "store": "Billa",
+    "oldPrice": 2.66,
+    "price": 1.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -25320,6 +28392,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:291957646",
+    "name": "Lenor Промопакет омекотител 2 х 71 пранета,1 опаковка 1 изпиране = 0,05 € / 142 пранета",
+    "store": "Billa",
+    "oldPrice": 9.71,
+    "price": 7.92,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:224858730",
     "name": "Lindt Корнет Тирамису 200 г",
     "store": "Billa",
@@ -25341,6 +28425,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:281489733",
+    "name": "Lindt Шоколад Lindor 100 г",
+    "store": "Billa",
+    "oldPrice": 2.92,
+    "price": 2.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/206877/200",
     "source": "SmartPazar"
   },
   {
@@ -25380,6 +28476,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:294997621",
+    "name": "Lotto Кроасан 110 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/143826/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:221807335",
+    "name": "Loyd Плодов чай малина и ягода 40 г",
+    "store": "Billa",
+    "oldPrice": 2.19,
+    "price": 1.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:286559199",
+    "name": "Magic Clean Ппопивателни кърпи S 3 бр.",
+    "store": "Billa",
+    "oldPrice": 1.02,
+    "price": 0.76,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/126171/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:278661121",
     "name": "Majorette Колички за игра, 5 бр. в комплект",
     "store": "Billa",
@@ -25416,6 +28548,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:234326169",
+    "name": "Medix Обезмаслител с помпа 750 мл",
+    "store": "Billa",
+    "oldPrice": 3.22,
+    "price": 2.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/125822/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:217435348",
+    "name": "Medix Grill Препарат за кухня 500 мл",
+    "store": "Billa",
+    "oldPrice": 1.78,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/136833/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:299538558",
+    "name": "Medix Max Power Препарат за съдове 415 мл",
+    "store": "Billa",
+    "oldPrice": 1.12,
+    "price": 0.85,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/136514/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:230094141",
     "name": "Memel Синьо сирене",
     "store": "Billa",
@@ -25428,6 +28596,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:242222654",
+    "name": "Merci Бонбони 250 г",
+    "store": "Billa",
+    "oldPrice": 6.54,
+    "price": 4.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:229023256",
+    "name": "Metaxa Бренди 5* 0,7 л",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 11.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/201256/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:271983394",
     "name": "Mezzek Вино 0,75 л Сорт - Каберне Совиньон и Мавруд. . Температура на консумация 18 - 20°C.",
     "store": "Billa",
@@ -25437,6 +28629,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/34464/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:296130170",
+    "name": "Milde Тоалетна хартия 3 пласта 24 + 6 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": 10.99,
+    "price": 9.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/124275/200",
     "source": "SmartPazar"
   },
   {
@@ -25500,6 +28704,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:260983841",
+    "name": "Milky Dream пушена гауда",
+    "store": "Billa",
+    "oldPrice": 10.99,
+    "price": 8.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/107999/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:241297567",
+    "name": "Milora Бисквити с млечен или тъмен шоколад 125 г",
+    "store": "Billa",
+    "oldPrice": 1.99,
+    "price": 1.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:249955879",
+    "name": "Milora вафлени пури с шоколад или лешник 280 г",
+    "store": "Billa",
+    "oldPrice": 1.53,
+    "price": 1.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:245546278",
     "name": "Milora Шоколадови монети 96 г",
     "store": "Billa",
@@ -25536,6 +28776,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:269334200",
+    "name": "Monini Олио от гроздови семена 1 л",
+    "store": "Billa",
+    "oldPrice": 12.78,
+    "price": 8.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:251921271",
     "name": "Moritz Микс шоколадови фигури 100 г",
     "store": "Billa",
@@ -25556,6 +28808,30 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:237594522",
+    "name": "Nancy Тоалетен сапун 140 г",
+    "store": "Billa",
+    "oldPrice": 1.31,
+    "price": 0.65,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:254533617",
+    "name": "Natura Елда 500 г",
+    "store": "Billa",
+    "oldPrice": 1.49,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -25593,6 +28869,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:240719680",
+    "name": "Nestea студен чай 1,5 л",
+    "store": "Billa",
+    "oldPrice": 1.78,
+    "price": 1.14,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/88960/200",
     "source": "SmartPazar"
   },
   {
@@ -25716,6 +29004,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:205333656",
+    "name": "Nivea Дезодорант спрей 150 мл или Рол он 50 мл, 1 бр. различни аромати",
+    "store": "Billa",
+    "oldPrice": 5.62,
+    "price": 2.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/202116/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:253260778",
     "name": "Nivea Men Мъжки комплект Time for Gentle Refresh гел за брънене 200 мл + балсам за след бръснене 100 мл + дезодорант 150 мл + несесер",
     "store": "Billa",
@@ -25764,6 +29064,42 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:224792728",
+    "name": "Nova Brasilia Мляно кафе 450 г",
+    "store": "Billa",
+    "oldPrice": 9.04,
+    "price": 5.65,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/201102/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:254669850",
+    "name": "Nutella Лешников какаов крем 400 г",
+    "store": "Billa",
+    "oldPrice": 5.11,
+    "price": 4.09,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:265887415",
+    "name": "Oberon Кисели краставички деликатесни 680 г",
+    "store": "Billa",
+    "oldPrice": 1.89,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:263470167",
     "name": "Old Spice 'Мъжки Комлект The Super Mario стик 50 мл + спрей 150 мл + душ гел 250 мл",
     "store": "Billa",
@@ -25785,6 +29121,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/204183/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:254061753",
+    "name": "Olympus Планински чай 0,5 л",
+    "store": "Billa",
+    "oldPrice": 1.02,
+    "price": 0.86,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144914/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:249590229",
+    "name": "Olympus прясно мляко 1,7% 1 л",
+    "store": "Billa",
+    "oldPrice": 1.71,
+    "price": 1.38,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/188425/200",
     "source": "SmartPazar"
   },
   {
@@ -25812,6 +29172,54 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:222426708",
+    "name": "Palmolive Тоалетен сапун 90 г",
+    "store": "Billa",
+    "oldPrice": 1.17,
+    "price": 1.02,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/179813/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:212057456",
+    "name": "Pampers Giant Pack Бебешки гащички или пелени, различни размери 1 опаковка",
+    "store": "Billa",
+    "oldPrice": 26.48,
+    "price": 17.35,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/109459/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:208571161",
+    "name": "Pampers Premium Бебешки пелени, размер 1 или 2 ,46 - 52 бр. в опаковка",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 14.72,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/81415/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:299371394",
+    "name": "Parodontax Ultra Clean Паста за зъби 75 мл",
+    "store": "Billa",
+    "oldPrice": 5.6,
+    "price": 2.85,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/197279/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:224570438",
     "name": "Pergale Бонбони Magic of winter 114 г",
     "store": "Billa",
@@ -25821,6 +29229,66 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:268418753",
+    "name": "Persil Гел за пране 44 пранета или Дискове за пране 28 бр.",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 10.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/192492/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:218894058",
+    "name": "Perwoll Гел за пране 80 пранета",
+    "store": "Billa",
+    "oldPrice": 29.99,
+    "price": 13.59,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/138988/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:262496807",
+    "name": "Philicon Доматено пюре 7% 500 мл",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.82,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d76e8a64-a4a1-45df-bc03-a8a5909982bb.png",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:222089027",
+    "name": "Piperka Зелен фасул 680 г",
+    "store": "Billa",
+    "oldPrice": 2.04,
+    "price": 1.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/196099/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:226628241",
+    "name": "Platinium Водка 0,7 л",
+    "store": "Billa",
+    "oldPrice": 5.62,
+    "price": 4.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/181304/200",
     "source": "SmartPazar"
   },
   {
@@ -25848,6 +29316,54 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:291348142",
+    "name": "Pom-Bar Снакс Family pack 80 г",
+    "store": "Billa",
+    "oldPrice": 1.89,
+    "price": 1.09,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/107457/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:214886444",
+    "name": "President топено сирене 140 г",
+    "store": "Billa",
+    "oldPrice": 2.91,
+    "price": 1.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/181518/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232175756",
+    "name": "Pringles Чипс 165 г",
+    "store": "Billa",
+    "oldPrice": 3.06,
+    "price": 1.95,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/144791/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:243629394",
+    "name": "Pur Препарат за съдове 750 мл",
+    "store": "Billa",
+    "oldPrice": 2.4,
+    "price": 1.69,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/195684/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:238056573",
     "name": "Raffaello Гранд Коледа 8 x 125 г",
     "store": "Billa",
@@ -25857,6 +29373,54 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:287535246",
+    "name": "Rama Маргарин с масло 400 г",
+    "store": "Billa",
+    "oldPrice": 2.86,
+    "price": 1.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:232237138",
+    "name": "Ramazzotti Лимончело 0,7 л",
+    "store": "Billa",
+    "oldPrice": 10.99,
+    "price": 7.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/bd2f8d1e-579b-412f-a6a3-5b1eca8a010b.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:242239596",
+    "name": "Raxi Крекери 70 г",
+    "store": "Billa",
+    "oldPrice": 0.81,
+    "price": 0.61,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:277897991",
+    "name": "Red Bull енергийна напитка мултипак 4 х 0,25 л",
+    "store": "Billa",
+    "oldPrice": 5.01,
+    "price": 3.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/138188/200",
     "source": "SmartPazar"
   },
   {
@@ -25884,6 +29448,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:227695783",
+    "name": "Roshen Бисквити с шоколад Lovita 150 г",
+    "store": "Billa",
+    "oldPrice": 1.53,
+    "price": 0.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/142078/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:231214438",
     "name": "Roshen Коледен микс чанта или автобус 328 г",
     "store": "Billa",
@@ -25893,6 +29469,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/207926/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:235295095",
+    "name": "Roshen Шоколад с пълнеж 33 г",
+    "store": "Billa",
+    "oldPrice": 0.49,
+    "price": 0.29,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/137501/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:214706433",
+    "name": "Roshen Шоколад Bubble 80 г",
+    "store": "Billa",
+    "oldPrice": 1.49,
+    "price": 0.75,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/137501/200",
     "source": "SmartPazar"
   },
   {
@@ -25920,6 +29520,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:224042207",
+    "name": "Russian Standard Водка 0,7 л",
+    "store": "Billa",
+    "oldPrice": 13.85,
+    "price": 8.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/139892/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:299814920",
     "name": "Russian Standard Водка 0,7 л + 2 чаши 1 опаковка",
     "store": "Billa",
@@ -25928,6 +29540,42 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:207637511",
+    "name": "Sanitas Електрическа възглавница, за рамене и тил, 56 х 52 см, автоматично изключване след 90 мин.",
+    "store": "Billa",
+    "oldPrice": 29.99,
+    "price": 19.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:248983733",
+    "name": "Sanitas Електрическа подложка за легло, 150 х 80 см",
+    "store": "Billa",
+    "oldPrice": 29.99,
+    "price": 21.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:244509197",
+    "name": "Sanitas Електрическо одеяло, 180х130 см, 6 степени на температура",
+    "store": "Billa",
+    "oldPrice": 49.99,
+    "price": 39.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -25944,6 +29592,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:280241562",
+    "name": "Savex Color Гел за пране 68 пранета 1 изпиране = 0,17 € / 68 пранета",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 11.45,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/189289/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:245665100",
+    "name": "Savex Premium Гел или прах за пране 112 пранета",
+    "store": "Billa",
+    "oldPrice": 17.99,
+    "price": 15.28,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/189290/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:270414561",
     "name": "Scala Бяло вино 0,75 л + чаша 1 опаковка",
     "store": "Billa",
@@ -25952,6 +29624,42 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:266904926",
+    "name": "Semana Омекотител 75 пранета 1 изпиране = 0,05 € / 75 пранета",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 3.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/181122/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:204932712",
+    "name": "Sensodyne Whitening Паста за зъби 75 мл",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 3.5,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/197277/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:273831554",
+    "name": "Siku Комплект детски колички и принадлежности за игра",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 11.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -25992,6 +29700,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:261359321",
+    "name": "Snickers, Mars или Twix Шоколадов десерт 50 - 51 г",
+    "store": "Billa",
+    "oldPrice": 0.95,
+    "price": 0.71,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:262255447",
+    "name": "Somersby Сайдер Ягода и Лайм 0,0% алкохол 0,33 л",
+    "store": "Billa",
+    "oldPrice": 0.91,
+    "price": 0.65,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/184802/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:282814882",
     "name": "Stallion Selection Вино 0,75 л + чаша 1 опаковка",
     "store": "Billa",
@@ -26004,6 +29736,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:254956961",
+    "name": "Starfish Пушена сьомга 100 г",
+    "store": "Billa",
+    "oldPrice": 4.95,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/100158/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:236439326",
     "name": "Staropramen бира тъмно 0,5 л",
     "store": "Billa",
@@ -26013,6 +29757,18 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/136272/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:261110335",
+    "name": "STR8 Дезодорант спрей 150 мл",
+    "store": "Billa",
+    "oldPrice": 4.6,
+    "price": 2.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/79424/200",
     "source": "SmartPazar"
   },
   {
@@ -26040,6 +29796,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:259955870",
+    "name": "Suchard Бонбониера 234 - 276 г",
+    "store": "Billa",
+    "oldPrice": 5.99,
+    "price": 3.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:249781973",
+    "name": "Teo Rich Milk Течен сапун 900 мл",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 1.39,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/187905/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:215350387",
     "name": "Tesori D'oriente дамски комплект душ-гел 250 мл + дезодорант 150 мл",
     "store": "Billa",
@@ -26052,6 +29832,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:215422229",
+    "name": "Tira мляно кафе Crema 250 г",
+    "store": "Billa",
+    "oldPrice": 5.62,
+    "price": 2.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/pim-glovo/690254b4b523ccd7d0ca3529.png",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:217684677",
     "name": "Trefl Пъзел 9000 части,",
     "store": "Billa",
@@ -26060,6 +29852,18 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:220554243",
+    "name": "Tuborg бира 1 л",
+    "store": "Billa",
+    "oldPrice": 1.22,
+    "price": 0.79,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
     "imageUrl": "",
     "source": "SmartPazar"
   },
@@ -26085,6 +29889,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:259165565",
+    "name": "VAT 69 Уиски 0,7 л",
+    "store": "Billa",
+    "oldPrice": 9.69,
+    "price": 6.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:206632519",
+    "name": "Vegetal Compass Пастет 125 г",
+    "store": "Billa",
+    "oldPrice": 1.15,
+    "price": 0.89,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/130444/200",
     "source": "SmartPazar"
   },
   {
@@ -26136,6 +29964,90 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:234995676",
+    "name": "Vivess Миксер, 300W, 5 скорости и турбо функция",
+    "store": "Billa",
+    "oldPrice": 28.12,
+    "price": 20.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:265226397",
+    "name": "Vivess Мултифункционален чопър, 300W, 0,5 л - 2 скорости на смилане",
+    "store": "Billa",
+    "oldPrice": 27.6,
+    "price": 21.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:283895590",
+    "name": "Vivess Парна четка, 1000-1200W, 150 мл контейнер за вода, удобна за път",
+    "store": "Billa",
+    "oldPrice": 29.99,
+    "price": 20.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:285056215",
+    "name": "Vivess Пасатор, 400W, 2 скорости на пасиране",
+    "store": "Billa",
+    "oldPrice": 23,
+    "price": 18.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:283764080",
+    "name": "Vivess Сешоар, 1600W, с йонизираща функция",
+    "store": "Billa",
+    "oldPrice": 39.99,
+    "price": 27.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:273696227",
+    "name": "Vivess Тостер, 1050W, с функция за размразяване, 6 степени на изпичане",
+    "store": "Billa",
+    "oldPrice": 33.99,
+    "price": 24.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:203130175",
+    "name": "Vivess Уред за гофрети, 1200W, плочи с незалепващо покритие ILAG®",
+    "store": "Billa",
+    "oldPrice": 33.99,
+    "price": 24.99,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:298543342",
     "name": "Winter Woodland Маслени бисквити в метална кутия 150 г",
     "store": "Billa",
@@ -26148,6 +30060,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Billa:271481329",
+    "name": "Yummy Бяло млечно блокче 85 г",
+    "store": "Billa",
+    "oldPrice": null,
+    "price": 0.86,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/8fafe714-7143-482c-b8a0-8b5ef0b4492a.webp",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:269415679",
+    "name": "Zebra Professional Кухненска ролка 2 пласта 1 бр.",
+    "store": "Billa",
+    "oldPrice": 3.57,
+    "price": 2.05,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/1bae4945-1892-4026-b5fc-5291007ac1a5.png?t=W3sicmVzaXplIjp7Im1vZGUiOiJmaXQiLCJ3aWR0aCI6MzIwLCJoZWlnaHQiOjMyMH19XQ==",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Billa:256968937",
     "name": "Zenker Формичка за сладки, различни форми 1 бр.",
     "store": "Billa",
@@ -26157,6 +30093,30 @@
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
     "imageUrl": "https://ebag.bg/products/images/68852/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:212260075",
+    "name": "Zestoka Zemunska Ракия дюлева Premium 0,7 л",
+    "store": "Billa",
+    "oldPrice": 16.79,
+    "price": 13.49,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "Billa:247432774",
+    "name": "Zott моцарела 125 г",
+    "store": "Billa",
+    "oldPrice": 1.73,
+    "price": 1.19,
+    "validFrom": "10.12",
+    "validUntil": "16.12",
+    "url": "https://ssbbilla.site/catalog/predstoyashta-broshura",
+    "imageUrl": "https://ebag.bg/products/images/47937/200",
     "source": "SmartPazar"
   },
   {
@@ -27464,7 +31424,7 @@
     "validFrom": "03.12",
     "validUntil": "09.12",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/pim-glovo/675c15800161be59eb8d0a48.png",
     "source": "SmartPazar"
   },
   {
@@ -31160,7 +35120,7 @@
     "validFrom": "03.12",
     "validUntil": "09.12",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/15266ba9-49be-4c7b-933a-f89a0ec0868e.png",
     "source": "SmartPazar"
   },
   {
@@ -34124,7 +38084,7 @@
     "validFrom": "03.12",
     "validUntil": "09.12",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/24712f5b-75cc-4790-90b7-bee0815d8a05.jpg",
     "source": "SmartPazar"
   },
   {
@@ -35004,6 +38964,54 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41006397",
+    "name": "*Наденица ЕЛИТ МЕС Чубрикова вак., кг",
+    "store": "T-Market",
+    "oldPrice": 4.25,
+    "price": 2.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40592901",
+    "name": "*Пиле ЛУДОГОРСКО кг",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.59,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/208861/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40700726",
+    "name": "Банани, Еквадор, кг.(Клас I)",
+    "store": "T-Market",
+    "oldPrice": 1.96,
+    "price": 1.29,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/8fa122d3-839a-4b30-8bd0-84db958bc717.jpg",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40748239",
+    "name": "Баничка пура със сирене ТТ бр",
+    "store": "T-Market",
+    "oldPrice": 0.63,
+    "price": 0.31,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/94515/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:40542257",
     "name": "Бира ASTIKA PET 3.3% 2л",
     "store": "T-Market",
@@ -35013,6 +39021,30 @@
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40835926",
+    "name": "Бира ZAGORKA pet 5% 2л",
+    "store": "T-Market",
+    "oldPrice": 1.68,
+    "price": 1.15,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41052421",
+    "name": "Бисквити РОДЕН КРАЙ обикновени 120г",
+    "store": "T-Market",
+    "oldPrice": 0.86,
+    "price": 0.43,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/188467/200",
     "source": "SmartPazar"
   },
   {
@@ -35040,6 +39072,54 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41388369",
+    "name": "Вино EMINE Каберне Сов.&Мерло12%750мл",
+    "store": "T-Market",
+    "oldPrice": 7.1,
+    "price": 3.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/140097/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41388368",
+    "name": "Вино EMINE Совиньон блан 13.5% 750мл",
+    "store": "T-Market",
+    "oldPrice": 7.1,
+    "price": 3.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41388388",
+    "name": "Вино EMINE Шардоне резерва 13.5% 750мл",
+    "store": "T-Market",
+    "oldPrice": 7.1,
+    "price": 3.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/140094/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40010997",
+    "name": "Грах BONDUELLE 400гр",
+    "store": "T-Market",
+    "oldPrice": 2.3,
+    "price": 1.69,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/102133/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41036290",
     "name": "Грах Chef is… D'AUCY млад 400г",
     "store": "T-Market",
@@ -35049,6 +39129,102 @@
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/198544/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40713867",
+    "name": "Картофи Мити, кг. ОПС",
+    "store": "T-Market",
+    "oldPrice": 1.02,
+    "price": 0.69,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/207247/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40177035",
+    "name": "Кафе LAVAZZA Qualita rossa 250гр",
+    "store": "T-Market",
+    "oldPrice": 6.82,
+    "price": 5.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/204437/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40396186",
+    "name": "Кафе NOVA BRASILIA джезве 200гр",
+    "store": "T-Market",
+    "oldPrice": 3.48,
+    "price": 2.69,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/204491/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41194771",
+    "name": "Кафе NOVA BRASILIA Зърна 900г",
+    "store": "T-Market",
+    "oldPrice": 17.38,
+    "price": 11.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/190251/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40396185",
+    "name": "Кафе NOVA BRASILIA класик 200гр",
+    "store": "T-Market",
+    "oldPrice": 3.48,
+    "price": 2.69,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206332/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40846478",
+    "name": "Кафе NOVA BRASILIA Espresso Gold 200гр",
+    "store": "T-Market",
+    "oldPrice": 3.48,
+    "price": 2.69,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/204489/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41003883",
+    "name": "Кашкавал от кр. мляко БЕЛИИСА 400г",
+    "store": "T-Market",
+    "oldPrice": 6.44,
+    "price": 3.59,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41352115",
+    "name": "Кашкавал от кр. мляко ПОЛИННА 750г",
+    "store": "T-Market",
+    "oldPrice": 9.2,
+    "price": 5.79,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -35064,6 +39240,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41309283",
+    "name": "Кашкавал от краве мляко МУРГАШ 200г",
+    "store": "T-Market",
+    "oldPrice": 3.35,
+    "price": 2.85,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/86200/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41340577",
     "name": "Кашкавал от краве мляко НА ХОРОТО, 400г",
     "store": "T-Market",
@@ -35071,6 +39259,42 @@
     "price": 3.69,
     "validFrom": "01.12",
     "validUntil": "21.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41087451",
+    "name": "Кашкавал от краве мляко НАБОРЪ, 400гр",
+    "store": "T-Market",
+    "oldPrice": 5.01,
+    "price": 4.09,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40895499",
+    "name": "Кисело мляко БАЛКАН 3,6% 400г",
+    "store": "T-Market",
+    "oldPrice": 0.92,
+    "price": 0.65,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/195709/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41079926",
+    "name": "Кисело мляко БУЛГАРЧЕ 2% 400гр",
+    "store": "T-Market",
+    "oldPrice": 0.73,
+    "price": 0.55,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
     "source": "SmartPazar"
@@ -35100,6 +39324,90 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41271860",
+    "name": "Колбас КОЛБАСО камчия 750гр",
+    "store": "T-Market",
+    "oldPrice": 3.13,
+    "price": 1.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41271858",
+    "name": "Колбас КОЛБАСО телешки 750гр",
+    "store": "T-Market",
+    "oldPrice": 3.13,
+    "price": 1.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/6865aaf4-77e6-43b4-b143-50ec6d691531.png",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41271859",
+    "name": "Колбас КОЛБАСО хамбургски 750гр",
+    "store": "T-Market",
+    "oldPrice": 3.13,
+    "price": 1.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40385820",
+    "name": "Колбас ТАНДЕМ камчия 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206911/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40385821",
+    "name": "Колбас ТАНДЕМ телешки 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206900/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40385822",
+    "name": "Колбас ТАНДЕМ хамбургски 300гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.3,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206913/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40452642",
+    "name": "Краве масло PRESIDENT 82% 200гр",
+    "store": "T-Market",
+    "oldPrice": 4.41,
+    "price": 2.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/30378/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41129309",
     "name": "Краве сирене ДУНАВИЯ в саламура 400гр",
     "store": "T-Market",
@@ -35112,15 +39420,99 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:40679137",
+    "name": "Краве сирене МАДЖАРОВ ЗНП 700 г",
+    "store": "T-Market",
+    "oldPrice": 8.28,
+    "price": 6.39,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/134986/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40696395",
+    "name": "Кренвирш KEN 320гр",
+    "store": "T-Market",
+    "oldPrice": 3.06,
+    "price": 2.49,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/108237/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41325730",
-    "name": "Кренвирш вак.кг",
+    "name": "Кренвирши БИСТРИЦА вак.кг",
     "store": "T-Market",
     "oldPrice": 4.13,
     "price": 3.49,
     "validFrom": "01.12",
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
-    "imageUrl": "https://ebag.bg/products/images/136151/200",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41218418",
+    "name": "Кренвирши ДЕЛИКАТЕС ЖИТНИЦА нас.вак.кг",
+    "store": "T-Market",
+    "oldPrice": 8.69,
+    "price": 5.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/192932/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41088877",
+    "name": "Кренвирши ТАНДЕМ Стара планина, 320г",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.45,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206894/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41393632",
+    "name": "Кроасан WELL DONE ван&череша 60г",
+    "store": "T-Market",
+    "oldPrice": 0.46,
+    "price": 0.35,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41393621",
+    "name": "Кроасан WELL DONE какао 60г",
+    "store": "T-Market",
+    "oldPrice": 0.46,
+    "price": 0.35,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40923316",
+    "name": "Лютеница ПЪРВОМАЙСКИ ОРКЕСТЪР 560г",
+    "store": "T-Market",
+    "oldPrice": 2.43,
+    "price": 1.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -35131,6 +39523,54 @@
     "price": 2.59,
     "validFrom": "01.12",
     "validUntil": "21.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40402662",
+    "name": "Макарони DIVELLA пълнозърнести 500 гр",
+    "store": "T-Market",
+    "oldPrice": 1.82,
+    "price": 1.19,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40145397",
+    "name": "Макарони DIVELLA Fusilli 500г",
+    "store": "T-Market",
+    "oldPrice": 1.82,
+    "price": 0.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40145393",
+    "name": "Макарони DIVELLA Gomiti 500г",
+    "store": "T-Market",
+    "oldPrice": 1.82,
+    "price": 0.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40145392",
+    "name": "Макарони DIVELLA Pene Rigate 500г",
+    "store": "T-Market",
+    "oldPrice": 1.82,
+    "price": 0.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "",
     "source": "SmartPazar"
@@ -35157,6 +39597,90 @@
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/129693/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41208048",
+    "name": "Маслини Каламон 181-230 нас.кг",
+    "store": "T-Market",
+    "oldPrice": 8.99,
+    "price": 5.49,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/192361/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41407510",
+    "name": "Маслини черни Колосал 121-140 нас.кг",
+    "store": "T-Market",
+    "oldPrice": 5.69,
+    "price": 3.79,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206459/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40384461",
+    "name": "Моркови,Турция, кг. ОПС",
+    "store": "T-Market",
+    "oldPrice": 1.29,
+    "price": 0.79,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/94c757f0-62a0-44c0-ab14-bd6f09cdfac1.png",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40614938",
+    "name": "Наденица ЛЕКИ македонска нас.кг",
+    "store": "T-Market",
+    "oldPrice": 8.91,
+    "price": 5.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144618/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41375425",
+    "name": "Наденица ЛЕКИ пак.кг",
+    "store": "T-Market",
+    "oldPrice": 8.91,
+    "price": 5.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/144758/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40396423",
+    "name": "Олио КАЛИАКРА слънчогледово 1л",
+    "store": "T-Market",
+    "oldPrice": 2.04,
+    "price": 1.79,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/104737/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40771591",
+    "name": "Ориз FIORRE Бисерен 1кг",
+    "store": "T-Market",
+    "oldPrice": 2.55,
+    "price": 1.79,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -35232,6 +39756,54 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:41383927",
+    "name": "Пиле Лудогорско, каш.,кг",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.59,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/208861/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41368980",
+    "name": "Препарат за съдове FAIRY Lemon 900мл",
+    "store": "T-Market",
+    "oldPrice": 4.01,
+    "price": 2.85,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/186901/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41368616",
+    "name": "Препарат за съдове FAIRY Pom&Oran 900мл",
+    "store": "T-Market",
+    "oldPrice": 4.01,
+    "price": 2.85,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/181342/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40395003",
+    "name": "Прясно мляко ВЕРЕЯ 3% 1л",
+    "store": "T-Market",
+    "oldPrice": 1.56,
+    "price": 1.39,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/175297/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:40777675",
     "name": "Ракия ТРОЯН кайсиева 38% 700мл",
     "store": "T-Market",
@@ -35253,6 +39825,66 @@
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/107355/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41048273",
+    "name": "Салам МАДЖАРОВ Бургас, 260гр",
+    "store": "T-Market",
+    "oldPrice": 4.99,
+    "price": 3.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/201055/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41255961",
+    "name": "Салам KOSTELEC Highland 700гр",
+    "store": "T-Market",
+    "oldPrice": 8.18,
+    "price": 5.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41373276",
+    "name": "Св. плешка без кост пр. Испания вак.кг",
+    "store": "T-Market",
+    "oldPrice": 6.42,
+    "price": 2.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41274244",
+    "name": "Св.плешка без кост нас.кг пр. Испания",
+    "store": "T-Market",
+    "oldPrice": 6.42,
+    "price": 2.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40145250",
+    "name": "Спагети DIVELLA ristorante 500г",
+    "store": "T-Market",
+    "oldPrice": 1.82,
+    "price": 0.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "",
     "source": "SmartPazar"
   },
   {
@@ -35376,6 +40008,30 @@
     "source": "SmartPazar"
   },
   {
+    "id": "T-Market:40395390",
+    "name": "Шоколад МЛЕЧЕН 80гр",
+    "store": "T-Market",
+    "oldPrice": 1.08,
+    "price": 0.75,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/99295/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41139766",
+    "name": "Шоколад LACMI млечен 90г",
+    "store": "T-Market",
+    "oldPrice": 1.67,
+    "price": 1.25,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/192597/200",
+    "source": "SmartPazar"
+  },
+  {
     "id": "T-Market:41220015",
     "name": "Шоколад MERCI млечен 100 гр",
     "store": "T-Market",
@@ -35385,6 +40041,42 @@
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
     "imageUrl": "https://ebag.bg/products/images/187501/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:41198468",
+    "name": "Шоколад ROSHEN milk bubble 80гр",
+    "store": "T-Market",
+    "oldPrice": 1.39,
+    "price": 0.89,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/137501/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40734809",
+    "name": "Шунка ТАНДЕМ 300гр",
+    "store": "T-Market",
+    "oldPrice": 4.6,
+    "price": 3.45,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://ebag.bg/products/images/206888/200",
+    "source": "SmartPazar"
+  },
+  {
+    "id": "T-Market:40384368",
+    "name": "Ябълки Шарени кг. Полша ОПС",
+    "store": "T-Market",
+    "oldPrice": 1.53,
+    "price": 0.99,
+    "validFrom": "08.12",
+    "validUntil": "14.12",
+    "url": "https://tmarket.bg/page/ceni-za-denya",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d7d868fb-5cf1-4030-b2c2-775f83031b14.png",
     "source": "SmartPazar"
   }
 ]

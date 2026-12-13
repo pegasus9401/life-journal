@@ -188,7 +188,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/235_00094468_P",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00094468_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -620,7 +620,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2830130000000_BG_P-1",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2830130000000_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -812,7 +812,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00064671_P-3",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700203_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -1004,7 +1004,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/8714258005923_BG_P",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00069225_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -1196,7 +1196,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4623_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/153_00033406B_P",
     "source": "SmartPazar"
   },
   {
@@ -1772,7 +1772,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/21005915_P",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_21005915_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -1868,7 +1868,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00024987C_P",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00024987_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -2001,18 +2001,6 @@
     "validUntil": "27.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20989963_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:121015461",
-    "name": "Коледна звезда в керамика Дядо Коледа",
-    "store": "Kaufland",
-    "oldPrice": null,
-    "price": 3.99,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4049726117209_BG_P-1",
     "source": "SmartPazar"
   },
   {
@@ -2900,7 +2888,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/09700133_P-2",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_09700133_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -3117,30 +3105,6 @@
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
     "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20890840",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:101000438",
-    "name": "Пилешки крила от свежата витрина",
-    "store": "Kaufland",
-    "oldPrice": 3.57,
-    "price": 2.99,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2810840000000_BG_P",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:100103969",
-    "name": "Пилешки обезкостен бут от свежата витрина",
-    "store": "Kaufland",
-    "oldPrice": null,
-    "price": 5.11,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/183_00103969_P",
     "source": "SmartPazar"
   },
   {
@@ -4404,30 +4368,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:109701733",
-    "name": "Червени ябълки",
-    "store": "Kaufland",
-    "oldPrice": 1.29,
-    "price": 0.79,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_09701733_P.jpg",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Kaufland:109700610",
-    "name": "Червени ябълки 2 кг в плик",
-    "store": "Kaufland",
-    "oldPrice": 2.55,
-    "price": 1.39,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/25025101_BG_P-1",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:109701890",
     "name": "Червени ябълки Бребърн",
     "store": "Kaufland",
@@ -4484,7 +4424,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2830650000000_BG_P-1",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/2830650000000_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -4820,7 +4760,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00374439FRb-1",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00086849_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -5132,7 +5072,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/1023549000002_BG_P-1",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00023448_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -5612,7 +5552,7 @@
     "validFrom": "23.11",
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/21001174_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/8712023015627_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -5672,7 +5612,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20673538_596",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20673538_596_20copy",
     "source": "SmartPazar"
   },
   {
@@ -6332,7 +6272,7 @@
     "validFrom": "23.11",
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20012085_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5000281040899_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -6392,7 +6332,7 @@
     "validFrom": "23.11",
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/21000801_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800502632443_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -7260,18 +7200,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Kaufland:102402950",
-    "name": "Davidoff Мляно кафе различни видове 250 г",
-    "store": "Kaufland",
-    "oldPrice": 11.69,
-    "price": 6.59,
-    "validFrom": "23.11",
-    "validUntil": "20.12",
-    "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/491_02402950",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Kaufland:100501080",
     "name": "De Lucia Моцарела 125 г",
     "store": "Kaufland",
@@ -7472,7 +7400,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800000600647_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00016302_P",
     "source": "SmartPazar"
   },
   {
@@ -8876,7 +8804,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5205461200098_BG_P-1",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00047382_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -11072,7 +11000,7 @@
     "validFrom": "23.11",
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20718751_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800000111228_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -11672,7 +11600,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20693421_P.jpg",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/654_20693421",
     "source": "SmartPazar"
   },
   {
@@ -13328,7 +13256,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3800037600023_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/403_20268250_P",
     "source": "SmartPazar"
   },
   {
@@ -14168,7 +14096,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/04700124_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/9005800362915_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -14912,7 +14840,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00101043_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00101043_607",
     "source": "SmartPazar"
   },
   {
@@ -14972,7 +14900,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20608089_P.jpg",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066627708343_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -14984,7 +14912,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066627129254_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066627632051_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -15020,7 +14948,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20274311_P.jpg",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066627614361_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -15032,7 +14960,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066633085926_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066627376559_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -15056,7 +14984,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066632076611_BG_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4066627634475_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -15944,7 +15872,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/3137610000544_BG_P-1",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_06500641_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -15956,7 +15884,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/785_00105511_P_B-1",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00105511_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -16448,7 +16376,7 @@
     "validFrom": "23.11",
     "validUntil": "20.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/571_20092552_1_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/8001935004158_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -16789,7 +16717,7 @@
   },
   {
     "id": "Kaufland:120769452",
-    "name": "Sobieski Superior Водка 40% vol 0,7 л + чаша",
+    "name": "Sobieski Superior Водка 0,7 л + чаша",
     "store": "Kaufland",
     "oldPrice": 12.69,
     "price": 7.99,
@@ -17264,7 +17192,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/00115144_P",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/4061445008255_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -17372,7 +17300,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/20343304_P-1",
+    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_20343304_P.jpg",
     "source": "SmartPazar"
   },
   {
@@ -18284,7 +18212,7 @@
     "validFrom": "07.12",
     "validUntil": "13.12",
     "url": "https://www.kaufland.bg/aktualni-predlozheniya/oferti.html",
-    "imageUrl": "https://media.kaufland.com/images/PPIM/KMO/BG300_00074256_P.jpg",
+    "imageUrl": "https://kaufland.media.schwarz/is/image/schwarz/5901887008316_BG_P",
     "source": "SmartPazar"
   },
   {
@@ -19368,6 +19296,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Lidl:11030061",
+    "name": "Круши за kg",
+    "store": "Lidl",
+    "oldPrice": 2.99,
+    "price": 1.89,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.lidl.bg/p/krusi/p11030061",
+    "imageUrl": "https://www.lidl.bg/assets/gcpac32fc462787456ab7ebd5b7c1fac34c.jpg",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Lidl:11468414",
     "name": "КФМ Шунка Виенска 200 g",
     "store": "Lidl",
@@ -19455,7 +19395,7 @@
     "id": "Lidl:11150779",
     "name": "Мандарини 2 kg",
     "store": "Lidl",
-    "oldPrice": 3.39,
+    "oldPrice": null,
     "price": 2.79,
     "validFrom": "09.11",
     "validUntil": "14.02",
@@ -20472,6 +20412,18 @@
     "source": "SmartPazar"
   },
   {
+    "id": "Lidl:11029989",
+    "name": "Червени ябълки за kg",
+    "store": "Lidl",
+    "oldPrice": 1.27,
+    "price": 0.79,
+    "validFrom": "07.12",
+    "validUntil": "13.12",
+    "url": "https://www.lidl.bg/p/cerveni-yb'lki/p11029989",
+    "imageUrl": "https://www.lidl.bg/assets/gcpa9c0d92947a4450db7dcdbc71ac1a6ff.jpg",
+    "source": "SmartPazar"
+  },
+  {
     "id": "Lidl:11151084",
     "name": "Чери домати на клонка 300 g",
     "store": "Lidl",
@@ -20500,7 +20452,7 @@
     "name": "Четкани картофи за kg",
     "store": "Lidl",
     "oldPrice": 0.79,
-    "price": 0.55,
+    "price": 0.49,
     "validFrom": "14.12",
     "validUntil": "20.12",
     "url": "https://www.lidl.bg/p/cetkani-kartofi/p11151191",
@@ -24685,7 +24637,7 @@
   },
   {
     "id": "Lidl:11119142",
-    "name": "Parkside Саблен трион бр.",
+    "name": "PARKSIDE Саблен трион бр.",
     "store": "Lidl",
     "oldPrice": null,
     "price": 34.99,
@@ -25140,30 +25092,6 @@
     "source": "SmartPazar"
   },
   {
-    "id": "Lidl:11030061",
-    "name": "RYNECZEK LIDLA Круши за kg",
-    "store": "Lidl",
-    "oldPrice": 2.99,
-    "price": 1.89,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.lidl.bg/p/ryneczek-lidla-krusi/p11030061",
-    "imageUrl": "https://www.lidl.bg/assets/gcpac32fc462787456ab7ebd5b7c1fac34c.jpg",
-    "source": "SmartPazar"
-  },
-  {
-    "id": "Lidl:11029989",
-    "name": "RYNECZEK LIDLA Червени ябълки за kg",
-    "store": "Lidl",
-    "oldPrice": 1.27,
-    "price": 0.79,
-    "validFrom": "07.12",
-    "validUntil": "13.12",
-    "url": "https://www.lidl.bg/p/ryneczek-lidla-cerveni-yb'lki/p11029989",
-    "imageUrl": "https://www.lidl.bg/assets/gcpa9c0d92947a4450db7dcdbc71ac1a6ff.jpg",
-    "source": "SmartPazar"
-  },
-  {
     "id": "Lidl:11452586",
     "name": "SEMANA Омекотител 2 l",
     "store": "Lidl",
@@ -25513,7 +25441,7 @@
   },
   {
     "id": "Lidl:11110548",
-    "name": "Silvercrest Тостер за сандвичи или гофретник бр.",
+    "name": "SILVERCREST Тостер за сандвичи или гофретник бр.",
     "store": "Lidl",
     "oldPrice": null,
     "price": 10.19,
@@ -29180,7 +29108,7 @@
     "validFrom": "03.12",
     "validUntil": "30.12",
     "url": "https://ssbbilla.site/catalog/pre-xmas-catalogue",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/8c498680-9ad7-4d5b-ae51-64280ca44772.png",
     "source": "SmartPazar"
   },
   {
@@ -45248,7 +45176,7 @@
     "validFrom": "03.12",
     "validUntil": "01.01",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/pim-glovo/6b1bffb9c832648f2c1616d3.jpg",
     "source": "SmartPazar"
   },
   {
@@ -45416,7 +45344,7 @@
     "validFrom": "03.12",
     "validUntil": "01.01",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/43da3a85-0257-4a27-8fa8-130408cee6c7.jpg",
     "source": "SmartPazar"
   },
   {
@@ -45428,7 +45356,7 @@
     "validFrom": "03.12",
     "validUntil": "01.01",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/d4df6653-4b54-49cf-803d-b44ed3875c14.jpg",
     "source": "SmartPazar"
   },
   {
@@ -53228,7 +53156,7 @@
     "validFrom": "03.12",
     "validUntil": "01.01",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/menus-glovo/products/5cf2b2320f2828a9466fdb100daa3c56dc441b958b027c47f2a2b124aaffca74",
     "source": "SmartPazar"
   },
   {
@@ -53780,7 +53708,7 @@
     "validFrom": "03.12",
     "validUntil": "01.01",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/menus-glovo/products/9f1d1fbbf862c8ffcdc98788180908114f569b0f6c897b447b50f5ceea423a51",
     "source": "SmartPazar"
   },
   {
@@ -54200,7 +54128,7 @@
     "validFrom": "03.12",
     "validUntil": "01.01",
     "url": "https://www.fantastico.bg/special-offers",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/71f526d4-e17f-4d28-905d-7c42e01f8617.png",
     "source": "SmartPazar"
   },
   {
@@ -60500,7 +60428,7 @@
     "validFrom": "08.12",
     "validUntil": "14.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/5847194e-212a-466c-85f6-1510450bc4d5.png",
     "source": "SmartPazar"
   },
   {
@@ -61280,7 +61208,7 @@
     "validFrom": "01.12",
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/a115005e-47f9-4906-93b1-00b4b177fced.jpg",
     "source": "SmartPazar"
   },
   {
@@ -61292,7 +61220,7 @@
     "validFrom": "01.12",
     "validUntil": "21.12",
     "url": "https://tmarket.bg/page/ceni-za-denya",
-    "imageUrl": "",
+    "imageUrl": "https://glovo.dhmedia.io/image/global-catalog-glovo/nv-global-catalog/xe/1fc933d4-e440-4613-a7b4-3b399ba7ead3.webp",
     "source": "SmartPazar"
   },
   {
